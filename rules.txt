@@ -243817,10 +243817,10 @@
 ! Issues: https://github.com/hagezi/dns-blocklists/issues
 ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 28 Nov 2026 23:56 UTC
-! Version: 2026.1128.2356.48
+! Last modified: 29 Nov 2026 08:56 UTC
+! Version: 2026.1129.0856.14
 ! Syntax: AdBlock
-! Number of entries: 16598
+! Number of entries: 16602
 !
 ||ss.0001.xyz^
 ||ns.00dani.me^
@@ -246285,6 +246285,7 @@
 ||xx3madethis.ddnsking.com^
 ||dns.xyz.ddnss.eu^
 ||learnsowashcoorg.ddnss.org^
+||shared2.ddproxy.xyz^
 ||renaissance-go.de.com^
 ||kevinss-us-1.kevinss886.de5.net^
 ||dns.deadsec.net^
@@ -248881,7 +248882,6 @@
 ||dns.proprietarypenguin.com^
 ||dns.prosto-helper.ru^
 ||vpn-api.proton.me^
-||vpn.protondownload.com^
 ||vpncdn.protonweb.com^
 ||list.proxyloom.com^
 ||trial3.proxytale.lol^
@@ -257159,6 +257159,7 @@
 ||prosvetvpn.com^
 ||protectproxy.org^
 ||proton-vpn.help^
+||protondownload.com^
 ||protonvpn.ch^
 ||protonvpn.com^
 ||protonvpn.net^
@@ -257523,6 +257524,7 @@
 ||quintex.com^
 ||quivano.xyz^
 ||quix-vpn.com^
+||quiz-70.pro^
 ||quiz25.live^
 ||qulz.top^
 ||qumverta.ru^
@@ -258300,6 +258302,7 @@
 ||stop-block.com^
 ||storefront.ink^
 ||storkswift.com^
+||stormnighter.com^
 ||stormproxies.com^
 ||strassmair.org^
 ||streamixvpn.com^
@@ -260368,6 +260371,7 @@
 ||zkjgcbxp.com^
 ||zlpa.loan^
 ||znselxsz.com^
+||zo0g.site^
 ||zoihvj9m.com^
 ||zonevpn.com^
 ||zonmatrix.com^
