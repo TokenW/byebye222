@@ -241915,40 +241915,1899 @@
 @@||s1.wp.com^
 @@||redirect.appmetrica.yandex.com^
 @@||app-advertise.zhihuishu.com^
+0.0.0.0 100234.advision-adnw.jp
+0.0.0.0 100291.adnico.jp
+0.0.0.0 100602.advision-adnw.jp
+0.0.0.0 100651.advision-adnw.jp
+0.0.0.0 100800.advision-adnw.jp
+0.0.0.0 101623.sprout-ad.com
+0.0.0.0 107008.speead.jp
+0.0.0.0 150601.fc2rs.com
+0.0.0.0 2.chmato.me
+0.0.0.0 2016monclerselltokyo.net
+0.0.0.0 29730396.ranking.fc2.com
+0.0.0.0 2lwlh385os.com
+0.0.0.0 2mdn.info
+0.0.0.0 4107269.ranking.fc2.com
+0.0.0.0 4clvr.jp
+0.0.0.0 6ped2nd3yp.com
+0.0.0.0 PopCash.com
+0.0.0.0 a-c-engine.com
+0.0.0.0 a-cast.jp
+0.0.0.0 a-mobile.genieesspv.jp
+0.0.0.0 a.adnium.com
+0.0.0.0 a.adtng.com
+0.0.0.0 a.blogroll.click
+0.0.0.0 a.cookpad-ads.com
+0.0.0.0 a.gree.jp
+0.0.0.0 a.one.impact-ad.jp
+0.0.0.0 a.overlay.top
+0.0.0.0 a.shopserve.jp
+0.0.0.0 a.t.webtracker.jp
+0.0.0.0 a.teads.tv
+0.0.0.0 a1.goo.ne.jp
+0.0.0.0 aa.agkn.com
+0.0.0.0 aa.reviewplus.jp
+0.0.0.0 aaa.japanxvideos.mobi
+0.0.0.0 aaaf.jp
+0.0.0.0 aaddcount.com
+0.0.0.0 aag.yahooapis.jp
+0.0.0.0 ab.airpush.com
+0.0.0.0 ac.i2i.jp
+0.0.0.0 ac10.i2i.jp
+0.0.0.0 ac2.i2i.jp
+0.0.0.0 ac4.i2i.jp
+0.0.0.0 ac5.i2i.jp
+0.0.0.0 ac7.i2i.jp
+0.0.0.0 ac8.i2i.jp
+0.0.0.0 ac9.i2i.jp
+0.0.0.0 accessport.jp
+0.0.0.0 accessup.goldcows.com
+0.0.0.0 accounts.doubleclick.net
+0.0.0.0 ack.mynv.jp
+0.0.0.0 acuio.org
+0.0.0.0 ad-alp.net
+0.0.0.0 ad-analyze.jp
+0.0.0.0 ad-api-v01.uliza.jp
+0.0.0.0 ad-arata.com
+0.0.0.0 ad-arata.s3.amazonaws.com
+0.0.0.0 ad-brix.com
+0.0.0.0 ad-cloud.jp
+0.0.0.0 ad-count.jp
+0.0.0.0 ad-feed.com
+0.0.0.0 ad-g.doubleclick.net
+0.0.0.0 ad-hatena.com
+0.0.0.0 ad-house.mobi
+0.0.0.0 ad-image.val.jp
+0.0.0.0 ad-info.val.jp
+0.0.0.0 ad-link.jp
+0.0.0.0 ad-m.asia
+0.0.0.0 ad-miner.com
+0.0.0.0 ad-move.jp
+0.0.0.0 ad-nex.com
+0.0.0.0 ad-seek.jp
+0.0.0.0 ad-sell.com
+0.0.0.0 ad-shot.com
+0.0.0.0 ad-sp.biz
+0.0.0.0 ad-srv.co
+0.0.0.0 ad-stir.com
+0.0.0.0 ad-v.jp
+0.0.0.0 ad-vanx.com
+0.0.0.0 ad-wisteria.excite.co.jp
+0.0.0.0 ad.886644.com
+0.0.0.0 ad.a-ads.com
+0.0.0.0 ad.abema.io
+0.0.0.0 ad.ad-arata.com
+0.0.0.0 ad.ad-stir.com
+0.0.0.0 ad.adpon.jp
+0.0.0.0 ad.adresult.jp
+0.0.0.0 ad.adsrvr.org
+0.0.0.0 ad.agilemedia.jp
+0.0.0.0 ad.amanad.adtdp.com
+0.0.0.0 ad.angel-live.com
+0.0.0.0 ad.api.fello.net
+0.0.0.0 ad.apps.fm
+0.0.0.0 ad.aspm.jp
+0.0.0.0 ad.atdmt.com
+0.0.0.0 ad.auditude.com
+0.0.0.0 ad.caprofitx.adtdp.com
+0.0.0.0 ad.cosp.jp
+0.0.0.0 ad.cq-andc.jp
+0.0.0.0 ad.dc2.adtech.de
+0.0.0.0 ad.ddo.jp
+0.0.0.0 ad.dlbooks.to
+0.0.0.0 ad.dmm.com
+0.0.0.0 ad.doubleclick.net
+0.0.0.0 ad.douga-kan.com
+0.0.0.0 ad.dropbooks.tv
+0.0.0.0 ad.duga.jp
+0.0.0.0 ad.floq.jp
+0.0.0.0 ad.fout.jp
+0.0.0.0 ad.goo.ne.jp
+0.0.0.0 ad.gunosy.com
+0.0.0.0 ad.hatena.ne.jp
+0.0.0.0 ad.heypo.com
+0.0.0.0 ad.insight.a-i-ad.com
+0.0.0.0 ad.inter-edu.com
+0.0.0.0 ad.jorudan.co.jp
+0.0.0.0 ad.jp.ap.valuecommerce.com
+0.0.0.0 ad.jp.doubleclick.net
+0.0.0.0 ad.kau.li
+0.0.0.0 ad.leadboltads.net
+0.0.0.0 ad.linkshare.ne.jp
+0.0.0.0 ad.linksynergy.com
+0.0.0.0 ad.mediba.jp
+0.0.0.0 ad.mobadme.jp
+0.0.0.0 ad.moo-mam-tai.com
+0.0.0.0 ad.mtburn.com
+0.0.0.0 ad.net-tool.jp
+0.0.0.0 ad.netowl.jp
+0.0.0.0 ad.nicovideo.jp
+0.0.0.0 ad.pitta.ne.jp
+0.0.0.0 ad.polymorphicads.jp
+0.0.0.0 ad.pr.ameba.jp
+0.0.0.0 ad.primead.jp
+0.0.0.0 ad.searchteria.co.jp
+0.0.0.0 ad.smaad.jp
+0.0.0.0 ad.smv.to
+0.0.0.0 ad.sp.mbga.jp
+0.0.0.0 ad.ssp.d2c.ne.jp
+0.0.0.0 ad.val.jp
+0.0.0.0 ad.webdice.jp
+0.0.0.0 ad.xdomain.ne.jp
+0.0.0.0 ad1.nend.net
+0.0.0.0 ad2.candy-network.com
+0.0.0.0 ad2.fivecdm.com
+0.0.0.0 ad2.fm-p.jp
+0.0.0.0 ad2.maho.jp
+0.0.0.0 ad2.nend.net
+0.0.0.0 ad3.nend.net
+0.0.0.0 ad4.candy-network.com
+0.0.0.0 ad4.i2i.jp
+0.0.0.0 adap.tv
+0.0.0.0 adapf.com
+0.0.0.0 adapi.gunosy.com
+0.0.0.0 adaptv.advertising.com
+0.0.0.0 adc.media-rep.com
+0.0.0.0 adc01.media-rep.com
+0.0.0.0 adc02.media-rep.com
+0.0.0.0 adc03.media-rep.com
+0.0.0.0 adcdn.goo.ne.jp
+0.0.0.0 adck.crooz.jp
+0.0.0.0 adcloud.jp
+0.0.0.0 adclr.jp
+0.0.0.0 adcolony.com
+0.0.0.0 adcrops.net
+0.0.0.0 adcv.jp
+0.0.0.0 addelivery.seedapp.jp
+0.0.0.0 addeluxe.jp
+0.0.0.0 adexchangeguru.com
+0.0.0.0 adf.send.microad.jp
+0.0.0.0 adf.shinobi.jp
+0.0.0.0 adflare.jp
+0.0.0.0 adforest.net
+0.0.0.0 adfp.send.microad.jp
+0.0.0.0 adfurikun.jp
+0.0.0.0 adg.d2c.ne.jp
+0.0.0.0 adglare.net
+0.0.0.0 adimg.i2i.jp
+0.0.0.0 adimg.net
+0.0.0.0 adimp.excite.co.jp
+0.0.0.0 adimpkwd.excite.co.jp
+0.0.0.0 adingo.jp
+0.0.0.0 adingo.jp.eimg.jp
+0.0.0.0 adinte.jp
+0.0.0.0 adjust-net.jp
+0.0.0.0 adk2x.com
+0.0.0.0 adlantis.jp
+0.0.0.0 adlib.cptv.jp 
+0.0.0.0 adlove.jp
+0.0.0.0 adlpo.com
+0.0.0.0 adm.fwmrm.net
+0.0.0.0 adm.shinobi.jp
+0.0.0.0 admeme.net
+0.0.0.0 adminer.com
+0.0.0.0 adming.net
+0.0.0.0 admob.com
+0.0.0.0 admtpmp123.com
+0.0.0.0 admtpmp124.com
+0.0.0.0 adnetworkperformance.com
+0.0.0.0 adnico.genieesspv.jp
+0.0.0.0 adnico.jp
+0.0.0.0 adntokyo.gunosy.com
+0.0.0.0 adnxs.com
+0.0.0.0 adone.yicha.jp
+0.0.0.0 adotmob.com
+0.0.0.0 adp-pubd-static.adtdp.com
+0.0.0.0 adpimg.yicha.jp
+0.0.0.0 adpix.jp
+0.0.0.0 adplan-ds.com
+0.0.0.0 adplatform.jp
+0.0.0.0 adpon.net
+0.0.0.0 adpresso.valuecommerce.com
+0.0.0.0 adpriv.nikkei.com
+0.0.0.0 adprovider.maru.jp
+0.0.0.0 adrcf.com
+0.0.0.0 adresult-sp.jp
+0.0.0.0 adresult.jp
+0.0.0.0 adroll.com
+0.0.0.0 adrunnr.com
+0.0.0.0 ads-i2i.jp
+0.0.0.0 ads-tr.bigmining.com
+0.0.0.0 ads-twitter.com
+0.0.0.0 ads.admarvel.com
+0.0.0.0 ads.adxpansion.com
+0.0.0.0 ads.altema.jp
+0.0.0.0 ads.cb-cdn.com
+0.0.0.0 ads.cdn.rovio.com
+0.0.0.0 ads.exdynsrv.com
+0.0.0.0 ads.exoclick.com
+0.0.0.0 ads.gold
+0.0.0.0 ads.mediams.mb.softbank.jp
+0.0.0.0 ads.mediasmart.es
+0.0.0.0 ads.metropolis.co.jp
+0.0.0.0 ads.mopub.com
+0.0.0.0 ads.mp.mydas.mobi
+0.0.0.0 ads.newsdigest.jp
+0.0.0.0 ads.nexage.com
+0.0.0.0 ads.nicovideo.jp
+0.0.0.0 ads.pubmatic.com
+0.0.0.0 ads.ressp.net
+0.0.0.0 ads.rubiconproject.com
+0.0.0.0 ads.servebom.com
+0.0.0.0 ads.shorte.st
+0.0.0.0 ads.speead.jp
+0.0.0.0 ads.sprout-ad.com
+0.0.0.0 ads.stickyadstv.com
+0.0.0.0 ads.trafficjunky.net
+0.0.0.0 ads.uuuu.link
+0.0.0.0 ads.yahoo.com
+0.0.0.0 ads1.jp.msn.com
+0.0.0.0 ads1.msads.net
+0.0.0.0 ads2-adnow.com
+0.0.0.0 ads2.contentabc.com
+0.0.0.0 ads280dummy2.com
+0.0.0.0 adsee.jp
+0.0.0.0 adsensecustomsearchads.com
+0.0.0.0 adserver.adtechjp.com
+0.0.0.0 adserver.cxad.cxense.com
+0.0.0.0 adserver.juicyads.com
+0.0.0.0 adservice.google.co.jp
+0.0.0.0 adservice.google.com
+0.0.0.0 adsnative.com
+0.0.0.0 adsp.i2idata.com
+0.0.0.0 adsp1.i2i.jp
+0.0.0.0 adspaces.ero-advertising.com
+0.0.0.0 adstore.jp
+0.0.0.0 adsymptotic.com
+0.0.0.0 adtdp.com
+0.0.0.0 adtech.de
+0.0.0.0 adtechjp.com
+0.0.0.0 adticker.net
+0.0.0.0 adtilt.com
+0.0.0.0 adtrack.appcpi.net
+0.0.0.0 adtrack.king.com
+0.0.0.0 adtrue.com
+0.0.0.0 adult.likevideo.jp
+0.0.0.0 adultsuns.net
+0.0.0.0 adv.ad-splash.jp
+0.0.0.0 adv.addeluxe.jp
+0.0.0.0 adv.admeme.net
+0.0.0.0 adv.livelog.biz
+0.0.0.0 adv.mobsmart.net
+0.0.0.0 advack.net
+0.0.0.0 advbanners.global.ssl.fastly.net
+0.0.0.0 advertising.com
+0.0.0.0 advertising.jp.msn.com
+0.0.0.0 advision-adnw.genieesspv.jp
+0.0.0.0 advisionapp.yicha.jp
+0.0.0.0 advisionclick.yicha.jp
+0.0.0.0 advisionsort.yicha.jp
+0.0.0.0 advisionweb.yicha.jp
+0.0.0.0 advisionwebp.yicha.jp
+0.0.0.0 advnet.xyz
+0.0.0.0 advpic.yicha.jp
+0.0.0.0 advtrack.yicha.jp
+0.0.0.0 adw.addlv.smt.docomo.ne.jp
+0.0.0.0 adw.d2c.ne.jp
+0.0.0.0 adxpansion.com
+0.0.0.0 adxxx.me
+0.0.0.0 adxxx.org
+0.0.0.0 adyz.net
+0.0.0.0 adzerk.net
+0.0.0.0 adztec.com
+0.0.0.0 af-110.com
+0.0.0.0 af.moshimo.com
+0.0.0.0 afac.mopo.jp
+0.0.0.0 aff.celebritytrip.club
+0.0.0.0 aff.i-mobile.co.jp
+0.0.0.0 aff.jskyservices.com
+0.0.0.0 affil.jp
+0.0.0.0 affiliate.dtiserv.com
+0.0.0.0 affiliate.rakuten.co.jp
+0.0.0.0 affiliateone.jp
+0.0.0.0 afte.mopo.jp
+0.0.0.0 agilemedia.jp
+0.0.0.0 aid-ad.jp
+0.0.0.0 aid.send.microad.jp
+0.0.0.0 aimg.fc2.com
+0.0.0.0 aio.lp.mydas.mobi
+0.0.0.0 aja-recommend.com
+0.0.0.0 ala.durasite.net
+0.0.0.0 aladdin.genieesspv.jp
+0.0.0.0 alist.unitedblades.co.jp
+0.0.0.0 alogs.umengcloud.com
+0.0.0.0 alxsite.com
+0.0.0.0 amaprop.net
+0.0.0.0 aml.valuecommerce.com
+0.0.0.0 amoad.com
+0.0.0.0 ams.exad.jp
+0.0.0.0 ams900.goo.ne.jp
+0.0.0.0 amz-ad.a8.net
+0.0.0.0 ana2.tatsumi-sys.jp
+0.0.0.0 analytics-ingress-global.bitmovin.com
+0.0.0.0 analytics.cocolog-nifty.com
+0.0.0.0 analytics.global.sky.com
+0.0.0.0 analytics.ooyala.com
+0.0.0.0 analytics.qlook.net
+0.0.0.0 analytics.sleeknote.com
+0.0.0.0 analyzer.fc2.com
+0.0.0.0 analyzer2.fc2.com
+0.0.0.0 analyzer5.fc2.com
+0.0.0.0 analyzer5.fc2cn.com
+0.0.0.0 analyzer51.fc2.com
+0.0.0.0 analyzer52.fc2.com
+0.0.0.0 analyzer53.fc2.com
+0.0.0.0 analyzer54.fc2.com
+0.0.0.0 analyzer55.fc2.com
+0.0.0.0 android.giveapp.jp
+0.0.0.0 android.public.astrsk.net
+0.0.0.0 androidads20.adcolony.com
+0.0.0.0 androidsdk.ads.mp.mydas.mobi
+0.0.0.0 aniview.com
+0.0.0.0 anonymousdemographics.com
+0.0.0.0 antennash.com
+0.0.0.0 antennasync.me
+0.0.0.0 anz.rd.rakuten.co.jp
+0.0.0.0 aoe.aacdn.jp
+0.0.0.0 aoredi.com
+0.0.0.0 aos-creative.prf.hn
+0.0.0.0 ap-notify.bidagent.xad.com
+0.0.0.0 ap.ad-feed.com
+0.0.0.0 ap.lijit.com
+0.0.0.0 ap.octopuspop.com
+0.0.0.0 aphookkensidah.pro
+0.0.0.0 api-05.com
+0.0.0.0 api.ad.mediba.jp
+0.0.0.0 api.adfurikun.jp
+0.0.0.0 api.adgrowth.jp
+0.0.0.0 api.appsflyer.com
+0.0.0.0 api.curation.ameba.jp
+0.0.0.0 api.dable.io
+0.0.0.0 api.gameanalytics.com
+0.0.0.0 api.mb-click.jp
+0.0.0.0 api.mobula.sdk.duapps.com
+0.0.0.0 api.popin.cc
+0.0.0.0 api.primecaster.net
+0.0.0.0 api.pubnative.net
+0.0.0.0 api.ranking.rakuten.co.jp
+0.0.0.0 api.repro.io
+0.0.0.0 api.smartnews-ads.com
+0.0.0.0 api.sponsorpay.com
+0.0.0.0 api.triver.jp
+0.0.0.0 api.uca.cloud.unity3d.com
+0.0.0.0 api.unthem.com
+0.0.0.0 api.webpush.jp
+0.0.0.0 apiadapter.ad5track.com
+0.0.0.0 app-adforce.jp
+0.0.0.0 app-c.net
+0.0.0.0 app-measurement.com
+0.0.0.0 app.adjust.com
+0.0.0.0 app.adjust.net.in
+0.0.0.0 appad02.mbsp.jp
+0.0.0.0 appier.mobi
+0.0.0.0 appier.net
+0.0.0.0 applipromotion.com
+0.0.0.0 applovin.com
+0.0.0.0 applvn.com
+0.0.0.0 appnext-a.akamaihd.net
+0.0.0.0 appnext.com
+0.0.0.0 appnext.hs.llnwd.net
+0.0.0.0 appollo-plus.com
+0.0.0.0 appsdt.com
+0.0.0.0 apserver.net
+0.0.0.0 apvdr.com
+0.0.0.0 aqua.dmm.co.jp
+0.0.0.0 aquatas.com
+0.0.0.0 ard.yahoo.co.jp
+0.0.0.0 arms.livedoor.net
+0.0.0.0 as.a.bypass.jp
+0.0.0.0 as.ad.impact-ad.jp
+0.0.0.0 as.ao.impact-ad.jp
+0.0.0.0 as.bi.impact-ad.jp
+0.0.0.0 as.cd.impact-ad.jp
+0.0.0.0 as.ch.impact-ad.jp
+0.0.0.0 as.cw.impact-ad.jp
+0.0.0.0 as.dc.impact-ad.jp
+0.0.0.0 as.ebis.ne.jp
+0.0.0.0 as.hc.impact-ad.jp
+0.0.0.0 as.ik.impact-ad.jp
+0.0.0.0 as.in.impact-ad.jp
+0.0.0.0 as.it.impact-ad.jp
+0.0.0.0 as.iy.impact-ad.jp
+0.0.0.0 as.kd.impact-ad.jp
+0.0.0.0 as.ko.impact-ad.jp
+0.0.0.0 as.mc.impact-ad.jp
+0.0.0.0 as.mv.impact-ad.jp
+0.0.0.0 as.oe.impact-ad.jp
+0.0.0.0 as.se.impact-ad.jp
+0.0.0.0 as.sp.impact-ad.jp
+0.0.0.0 as.ve.impact-ad.jp
+0.0.0.0 as.yl.impact-ad.jp
+0.0.0.0 ashot.txxx.com
+0.0.0.0 asia.creativecdn.com
+0.0.0.0 asp.m-live.jp
+0.0.0.0 aspm.jp
+0.0.0.0 asset.adserver.vrizead.com
+0.0.0.0 assets.gunosy.com
+0.0.0.0 assys01.fc2.com
+0.0.0.0 astrsk.net
+0.0.0.0 asumi.shinobi.jp
+0.0.0.0 atech.ne.jp
+0.0.0.0 attr.appsflyer.com
+0.0.0.0 atwola.com
+0.0.0.0 auc.ca-conv.jp
+0.0.0.0 authedmine.com
+0.0.0.0 automoc.net
+0.0.0.0 aw.dw.impact-ad.jp
+0.0.0.0 awasete.nakanohito.jp
+0.0.0.0 ax.xrea.com
+0.0.0.0 axia-hakusan.com
+0.0.0.0 b.resad.mediaid.click
+0.0.0.0 b.smartnews.be
+0.0.0.0 b92.yahoo.co.jp
+0.0.0.0 b97.yahoo.co.jp
+0.0.0.0 ba.afl.rakuten.co.jp
+0.0.0.0 bag-hermes.com
+0.0.0.0 bagkakaku.com
+0.0.0.0 bagshop78.com
+0.0.0.0 banner.agoda.com
+0.0.0.0 banner.cybershop-affiliate.jp
+0.0.0.0 bannerbridge.net
+0.0.0.0 bannerfarm.aolp.jp
+0.0.0.0 bbns.ziyu.net
+0.0.0.0 bcloudhost.com
+0.0.0.0 bdv.bidvertiser.com
+0.0.0.0 bead-ad.com
+0.0.0.0 bellaveiskincare.com
+0.0.0.0 bestcopys.com
+0.0.0.0 bfile.shinobi.jp
+0.0.0.0 bibincom.com
+0.0.0.0 bid.adpicker.net
+0.0.0.0 bid.g.doubleclick.net
+0.0.0.0 bid.socdm.com
+0.0.0.0 bidgear.com
+0.0.0.0 bidswitch.net
+0.0.0.0 birkin30.com
+0.0.0.0 bizad.nikkeibp.co.jp
+0.0.0.0 black-diamond.asia
+0.0.0.0 blog-livedorr.com
+0.0.0.0 blog-sokuhou.com
+0.0.0.0 blog.alivedoors.com
+0.0.0.0 blog.livedooor.info
+0.0.0.0 blog.livelog.biz
+0.0.0.0 blog.with2.net
+0.0.0.0 blogranking.fc2.com
+0.0.0.0 blogroll.click
+0.0.0.0 blogroll.livedoor.net
+0.0.0.0 bluekai.com
+0.0.0.0 bn.dxlive.com
+0.0.0.0 bnr.coremagazine.co.jp
+0.0.0.0 bnserving.com
+0.0.0.0 bongacams.com
+0.0.0.0 bootstrapcdn.jdorfman.netdna-cdn.com
+0.0.0.0 boudja.com
+0.0.0.0 boxadstop.com
+0.0.0.0 bpm.eroterest.net
+0.0.0.0 brandcopy2016.com
+0.0.0.0 brandedcorner.com
+0.0.0.0 brandheya.com
+0.0.0.0 brandparis6.com
+0.0.0.0 broadstreetads.com
+0.0.0.0 brucelead.com
+0.0.0.0 bs.serving-sys.com
+0.0.0.0 btstatic.com
+0.0.0.0 burandsale.com
+0.0.0.0 burning-phoenix.kir.jp
+0.0.0.0 buyma.site
+0.0.0.0 buytowe.com
+0.0.0.0 bvlgarijapan.com
+0.0.0.0 bypass.ad-stir.com
+0.0.0.0 bypass.jp
+0.0.0.0 c.adingo.jp.eimg.jp
+0.0.0.0 c.admob.com
+0.0.0.0 c.af.moshimo.com
+0.0.0.0 c.betrad.com
+0.0.0.0 c.m-a-d.jp
+0.0.0.0 c.w.inmobi.com
+0.0.0.0 c1.popads.net
+0.0.0.0 c1exchange.com
+0.0.0.0 c2.popads.net
+0.0.0.0 ca-conv.jp
+0.0.0.0 ca.clcknads.pro
+0.0.0.0 cache.blozoo.info
+0.0.0.0 cache.send.microad.jp
+0.0.0.0 cache.ssend.microad.jp
+0.0.0.0 cache1.value-domain.com
+0.0.0.0 camstaterep.com
+0.0.0.0 candy-network.com
+0.0.0.0 caprofitx.adtop.com
+0.0.0.0 caprofitx.com
+0.0.0.0 cas.criteo.com
+0.0.0.0 casa24ore.com
+0.0.0.0 caycecole.com
+0.0.0.0 cc.i2i.jp
+0.0.0.0 cc2.i2i.jp
+0.0.0.0 cd.ladsp.com
+0.0.0.0 cdn-fluct.sh.adingo.jp
+0.0.0.0 cdn-guile.akamaized.net
+0.0.0.0 cdn-yjp.taboola.com
+0.0.0.0 cdn.ad1-click.com
+0.0.0.0 cdn.adnwif.smt.docomo.ne.jp
+0.0.0.0 cdn.adpicker.net
+0.0.0.0 cdn.adsafeprotected.com
+0.0.0.0 cdn.adtrue.com
+0.0.0.0 cdn.alistcloud.com
+0.0.0.0 cdn.apvdr.com
+0.0.0.0 cdn.as.amanad.adtdp.com
+0.0.0.0 cdn.astrsk.net
+0.0.0.0 cdn.bigmining.com
+0.0.0.0 cdn.caprofitx.com
+0.0.0.0 cdn.connectad.io
+0.0.0.0 cdn.cxense.com
+0.0.0.0 cdn.fivecdm.com
+0.0.0.0 cdn.lodeo.io
+0.0.0.0 cdn.media-a.net
+0.0.0.0 cdn.neppa-ad.com
+0.0.0.0 cdn.pic.crooz.jp
+0.0.0.0 cdn.popcash.net
+0.0.0.0 cdn.reporo.net
+0.0.0.0 cdn.rossoad.com
+0.0.0.0 cdn.smartnews-ads.com
+0.0.0.0 cdn.taboola.com
+0.0.0.0 cdn.taboolasyndication.com
+0.0.0.0 cdn.teads.tv
+0.0.0.0 cdn.trafficstars.com
+0.0.0.0 cdn.treasuredata.com
+0.0.0.0 cdn.tynt.com
+0.0.0.0 cdn.vt.open8.com
+0.0.0.0 cdn.x-lift.jp
+0.0.0.0 cdn.z-profit.com
+0.0.0.0 cdni.amoad.com
+0.0.0.0 cdns.lodeo.io
+0.0.0.0 celine-japan.com
+0.0.0.0 cf.cdn.inmobi.com
+0.0.0.0 cf.smaad.net
+0.0.0.0 cf.xad.com
+0.0.0.0 cf04.kanade-ad.net
+0.0.0.0 cgi.i-mobile.co.jp
+0.0.0.0 chez-lai.com
+0.0.0.0 chibauni.com
+0.0.0.0 chikayo-dsp.shinobi.jp
+0.0.0.0 ciltbakimiveguzellik.com
+0.0.0.0 ck.jp.ap.valuecommerce.com
+0.0.0.0 ck.storematch.jp
+0.0.0.0 cleaningmovies.analytics.qlook.net
+0.0.0.0 click-plus.genieesspv.jp
+0.0.0.0 click-plus.net
+0.0.0.0 click.adv.livedoor.com
+0.0.0.0 click.affiliate.ameba.jp
+0.0.0.0 click.atdmt.com
+0.0.0.0 click.dtiserv2.com
+0.0.0.0 click.duga.jp
+0.0.0.0 click.fout.jp
+0.0.0.0 click.j-a-net.jp
+0.0.0.0 click.speee-ad.jp
+0.0.0.0 click.ssp.d2c.ne.jp
+0.0.0.0 clickadu.com
+0.0.0.0 clicklink.jp
+0.0.0.0 clicks.rtad.io
+0.0.0.0 clicktrack.ziyu.net
+0.0.0.0 clicktrack2.ziyu.net
+0.0.0.0 clicktrack3.ziyu.net
+0.0.0.0 clicktrack4.ziyu.net
+0.0.0.0 clicktrack5.ziyu.net
+0.0.0.0 clinexcel.com
+0.0.0.0 clink.nifty.com
+0.0.0.0 clk.atdmt.com
+0.0.0.0 clksite.com
+0.0.0.0 cloudmobi.net
+0.0.0.0 cm.g.doubleclick.net
+0.0.0.0 cnhv.co
+0.0.0.0 cnt.affiliate.fc2.com
+0.0.0.0 cnt.fout.jp
+0.0.0.0 cobalten.com
+0.0.0.0 cocoad.jp
+0.0.0.0 code.orange-jelly.net
+0.0.0.0 coin-have.com
+0.0.0.0 coin-hive.com
+0.0.0.0 coinerra.com
+0.0.0.0 coinhive.com
+0.0.0.0 coinhiveproxy.com
+0.0.0.0 coinnebula.com
+0.0.0.0 comic-promotion.com
+0.0.0.0 conf.smartnews-ads.com
+0.0.0.0 connect.newzia.jp
+0.0.0.0 contents.7gogo.jp
+0.0.0.0 contents.adingo.jp.eimg.jp
+0.0.0.0 contents.purelovers.com
+0.0.0.0 contextual.media.net
+0.0.0.0 conv.fout.jp
+0.0.0.0 coolkaba.com
+0.0.0.0 coremetrics.com
+0.0.0.0 cosmi.io
+0.0.0.0 count.orca-pass.net
+0.0.0.0 counter.monkeybanana2.com
+0.0.0.0 counter.monkeybanana3.com
+0.0.0.0 counter.yadro.ru
+0.0.0.0 counter1.fc2.com
+0.0.0.0 counter2.blog.livedoor.com
+0.0.0.0 cpmly.com
+0.0.0.0 crashlytics.com
+0.0.0.0 creative.prf.hn
+0.0.0.0 creativecarrer.com
+0.0.0.0 creatives.gunosy.com
+0.0.0.0 crispadvertising.com
+0.0.0.0 criteo.com
+0.0.0.0 criteo.net
+0.0.0.0 crosspartners.net
+0.0.0.0 crosspromo.voodoo.io
+0.0.0.0 crs.adapf.com
+0.0.0.0 crwdcntrl.net
+0.0.0.0 crypto-loot.com
+0.0.0.0 cs.adingo.jp
+0.0.0.0 cs.adxpansion.com
+0.0.0.0 cs.r-ad.ne.jp
+0.0.0.0 csi.gstatic.com
+0.0.0.0 ct1.ojaru.jp
+0.0.0.0 ct1.xrea.com
+0.0.0.0 ct2.aikotoba.jp
+0.0.0.0 ct2.amigasa.jp
+0.0.0.0 ct2.harisen.jp
+0.0.0.0 ct2.momijioroshi.com
+0.0.0.0 ct2.wakatono.jp
+0.0.0.0 ctfile.ziyu.net
+0.0.0.0 ctibrc.org
+0.0.0.0 customize.dtiserv.com
+0.0.0.0 cvt.mydas.mobi
+0.0.0.0 cynergyper4mers.com
+0.0.0.0 d-cache.microad.jp
+0.0.0.0 d-markets.net
+0.0.0.0 d-track.send.microad.jp
+0.0.0.0 d.5.to
+0.0.0.0 d.agkn.com
+0.0.0.0 d.amoad.com
+0.0.0.0 d.exit-ad.com
+0.0.0.0 d.href.asia
+0.0.0.0 d.image-ad.jp
+0.0.0.0 d.pixiv.org
+0.0.0.0 d.socdm.com
+0.0.0.0 d1miuq6afqay8u.cloudfront.net
+0.0.0.0 d1z2jf7jlzjs58.cloudfront.net
+0.0.0.0 d28nwox1gdjlve.cloudfront.net
+0.0.0.0 d2c.ne.jp
+0.0.0.0 d2p8taqyjofgrq.cloudfront.net
+0.0.0.0 d2swpuhpwp3khd.cloudfront.net
+0.0.0.0 danmeneldur.com
+0.0.0.0 darknagar.ru
+0.0.0.0 deliver.ads2.iid.jp
+0.0.0.0 deliver.ads3.iid.jp
+0.0.0.0 delivery.adrecover.com
+0.0.0.0 delivery.locari.jp
+0.0.0.0 deloton.com
+0.0.0.0 deqwas-dsp.net
+0.0.0.0 deqwas.net
+0.0.0.0 dgauda.com
+0.0.0.0 dgpot.com
+0.0.0.0 dinermuseum.com
+0.0.0.0 diogene99.com
+0.0.0.0 directlink.jp
+0.0.0.0 directrev.com
+0.0.0.0 discoveryplus.popin.cc
+0.0.0.0 disqusads.com
+0.0.0.0 dist.bpc.ad-stir.com
+0.0.0.0 dlero.net
+0.0.0.0 dlp4luwpus5kr.cloudfront.net
+0.0.0.0 dlv.itmedia.jp
+0.0.0.0 doga.cm
+0.0.0.0 dokei777.com
+0.0.0.0 dominoad.com
+0.0.0.0 dot-metrix.com
+0.0.0.0 doubleclick.com
+0.0.0.0 doubleclick.ne.jp
+0.0.0.0 doubleclick.net
+0.0.0.0 dp.g.doubleclick.net
+0.0.0.0 dragontechs.com
+0.0.0.0 drkness.net
+0.0.0.0 ds.advg.jp
+0.0.0.0 dsg.hgigs.info
+0.0.0.0 dsp.adfarm1.adition.com
+0.0.0.0 dt.adsafeprotected.com
+0.0.0.0 dtscout.com
+0.0.0.0 dynalyst.jp
+0.0.0.0 dynamic.rakuten.co.jp
+0.0.0.0 e01.taggyad.jp
+0.0.0.0 eb2.3lift.com
+0.0.0.0 eco-tag.jp
+0.0.0.0 edu-huayu.com
+0.0.0.0 effectivemeasure.net
+0.0.0.0 emailretargeting.com
+0.0.0.0 engine.spotscenered.info
+0.0.0.0 enhance.genieesspv.jp
+0.0.0.0 enlvs.com
+0.0.0.0 ero-advertising.com
+0.0.0.0 erosoku.net
+0.0.0.0 et.w.inmobi.com
+0.0.0.0 etc.atja.jp
+0.0.0.0 eu-track.inside-graph.com
+0.0.0.0 eurocentrichandbags.com
+0.0.0.0 evelynswonderland.com
+0.0.0.0 events.appsflyer.com
+0.0.0.0 events.popinfo.jp
+0.0.0.0 evertherenous.info
+0.0.0.0 exaf.jp
+0.0.0.0 exit-ad.com
+0.0.0.0 exoclick.com
+0.0.0.0 exosrv.com
+0.0.0.0 eyeota.net
+0.0.0.0 f9uri.mymobilelead.com
+0.0.0.0 fam-8.net
+0.0.0.0 fam-ad.com
+0.0.0.0 fam.dsdemo.jp
+0.0.0.0 fancrew.jp
+0.0.0.0 feed.mikle.com
+0.0.0.0 feed.minpos.com
+0.0.0.0 feed.mobeek.net
+0.0.0.0 feeda.info
+0.0.0.0 fem-staffservice.ssl-lolipop.jp
+0.0.0.0 file.gamefeat.net
+0.0.0.0 file.ziyu.net
+0.0.0.0 fine-tv.net
+0.0.0.0 fingahvf.top
+0.0.0.0 fivecdm.com
+0.0.0.0 flagshipband.com
+0.0.0.0 flighttocapetown.com
+0.0.0.0 fls-fe.amazon-adsystem.com
+0.0.0.0 fluct.jp
+0.0.0.0 flurry.com
+0.0.0.0 focas.jp
+0.0.0.0 fod-cm-ad-v.webcdn.stream.ne.jp
+0.0.0.0 for-ward.jp
+0.0.0.0 forshrd.com
+0.0.0.0 fout.jp
+0.0.0.0 fractionalmedia.com
+0.0.0.0 free-video-movie.com
+0.0.0.0 fresh-tv.biz
+0.0.0.0 front.aid-ad.jp
+0.0.0.0 fsitel.com
+0.0.0.0 fullrss.net
+0.0.0.0 g.adimg.net
+0.0.0.0 g2.072m.com
+0.0.0.0 g2.gumgum.com
+0.0.0.0 gad.shinobi.jp
+0.0.0.0 gameanalysis.appcpi.net
+0.0.0.0 gamefeat.net
+0.0.0.0 garss.jp
+0.0.0.0 garss.tv
+0.0.0.0 gds786bomyc.com
+0.0.0.0 geniee.jp
+0.0.0.0 genieedmp.com
+0.0.0.0 genieesspv.jp
+0.0.0.0 geo.crtracklink.com
+0.0.0.0 geo.ertya.com
+0.0.0.0 get.mobu.jp
+0.0.0.0 get.mobu.jp.eimg.jp
+0.0.0.0 gigazine.asia
+0.0.0.0 ginf.adfurikun.jp
+0.0.0.0 girls-chat.tv
+0.0.0.0 glam.com
+0.0.0.0 global.msmtrakk06d.com
+0.0.0.0 glossom.co.jp
+0.0.0.0 glossom.jp
+0.0.0.0 glssp.jp
+0.0.0.0 glssp.net
+0.0.0.0 gmo-searchteria.jp
+0.0.0.0 gmossp-sp.jp
+0.0.0.0 go.ad1data.com
+0.0.0.0 go.bebi.com
+0.0.0.0 go.inmobi.com
+0.0.0.0 go.mobisla.com
+0.0.0.0 go.oclasrv.com
+0.0.0.0 go.onclasrv.com
+0.0.0.0 go.pushnative.com
+0.0.0.0 golds.lp.mydas.mobi
+0.0.0.0 googleads.g.doubleclick.net
+0.0.0.0 googleadservices.com
+0.0.0.0 grvspn.com
+0.0.0.0 gsspat.jp
+0.0.0.0 gsspcln.jp
+0.0.0.0 gssprt.jp
+0.0.0.0 guccimenjpsale.com
+0.0.0.0 guile.jp
+0.0.0.0 gum.dlbooks.to
+0.0.0.0 gum.xbooks.to
+0.0.0.0 gusion.space
+0.0.0.0 h.accesstrade.net
+0.0.0.0 h.parrable.com
+0.0.0.0 hamalibg.biz
+0.0.0.0 hananokai.tv
+0.0.0.0 hbb.afl.rakuten.co.jp
+0.0.0.0 hermesmax.com
+0.0.0.0 hihumi.biz
+0.0.0.0 hilltopads.net
+0.0.0.0 histats.com
+0.0.0.0 hitcpm.com
+0.0.0.0 hitgraph.jp
+0.0.0.0 hitsite.crazy-bee.com
+0.0.0.0 hitweb.chosun.com
+0.0.0.0 housead.xofapp.xyz
+0.0.0.0 href.asia
+0.0.0.0 hypapa.com
+0.0.0.0 i-generation.jp
+0.0.0.0 i-mobile.co.jp
+0.0.0.0 i.adfurikun.jp
+0.0.0.0 i.adingo.jp
+0.0.0.0 i.amoad.com
+0.0.0.0 i.connectad.io
+0.0.0.0 i.image-ad.jp
+0.0.0.0 i.oksg.co
+0.0.0.0 i.popincdn.com
+0.0.0.0 i.socdm.com
+0.0.0.0 i.vcimg.jp
+0.0.0.0 i.w.inmobi.com
+0.0.0.0 i2ad.jp
+0.0.0.0 i2i.com
+0.0.0.0 i2i.jp
+0.0.0.0 i2idata.com
+0.0.0.0 i2iserv.com
+0.0.0.0 iadsdk.apple.com
+0.0.0.0 iaflstore.jp
+0.0.0.0 ib.adnxs.com
+0.0.0.0 ib.affil.jp
+0.0.0.0 icoolauto.com
+0.0.0.0 igp06.gameloft.com
+0.0.0.0 ilvjp.com
+0.0.0.0 im-apps.net
+0.0.0.0 im.ov.yahoo.co.jp
+0.0.0.0 image-vsc.microad.jp
+0.0.0.0 image.bypass.jp
+0.0.0.0 image.d-064.com
+0.0.0.0 image.g-deai.net
+0.0.0.0 image.garss.tv
+0.0.0.0 image.j-a-net.jp
+0.0.0.0 image.moshimo.com
+0.0.0.0 image.smart-c.jp
+0.0.0.0 imagedvdreview.analytics.qlook.net
+0.0.0.0 images.xmax.jp
+0.0.0.0 img-space.net
+0.0.0.0 img.4clvr.jp
+0.0.0.0 img.ad-seek.jp
+0.0.0.0 img.ad2.maho.jp
+0.0.0.0 img.addeluxe.jp
+0.0.0.0 img.ak.impact-ad.jp
+0.0.0.0 img.aread.site
+0.0.0.0 img.bbchat.tv
+0.0.0.0 img.bypass.jp
+0.0.0.0 img.dailyfortune.jp
+0.0.0.0 img.e-nls.com
+0.0.0.0 img.fluct.jp
+0.0.0.0 img.fluct.jp.eimg.jp
+0.0.0.0 img.i2i.jp
+0.0.0.0 img.ll.impact-ad.jp
+0.0.0.0 img.macromill.com
+0.0.0.0 img.mobee2.jp
+0.0.0.0 img.yomereba.com
+0.0.0.0 img1.nend.net
+0.0.0.0 img5-ak.cpcdn.com
+0.0.0.0 imgdisp.infocart.jp
+0.0.0.0 imp-adedge.i-mobile.co.jp
+0.0.0.0 imp.aiasahi.jp
+0.0.0.0 imp.xmax.jp
+0.0.0.0 impression.nend.net
+0.0.0.0 imrworldwide.com
+0.0.0.0 in.treasuredata.com
+0.0.0.0 indisancal.com
+0.0.0.0 infotop.jp
+0.0.0.0 ingameads.gameloft.com
+0.0.0.0 ingameads2.gameloft.com
+0.0.0.0 ingamesads.gameloft.com
+0.0.0.0 inmobi-jp.com
+0.0.0.0 inmobi.com
+0.0.0.0 inmobisdk-a.akamaihd.net
+0.0.0.0 insight.adsrvr.org
+0.0.0.0 inter1ads.com
+0.0.0.0 interstitial.fyber.com
+0.0.0.0 intertakekuhy.info
+0.0.0.0 iogous.com
+0.0.0.0 iphoneswitch.com
+0.0.0.0 ir-jp.amazon-adsystem.com
+0.0.0.0 itoman.doorblog.jp
+0.0.0.0 iwanttodeliver.com
+0.0.0.0 j-a-net.jp
+0.0.0.0 j.amoad.com
+0.0.0.0 j.exit-ad.com
+0.0.0.0 j.gmodmp.jp
+0.0.0.0 j.image-ad.jp
+0.0.0.0 j.microad.net
+0.0.0.0 j.sprout-ad.com
+0.0.0.0 j.zucks.net.zimg.jp
+0.0.0.0 j5sf.com
+0.0.0.0 jacbridge.com
+0.0.0.0 jennus.com
+0.0.0.0 jetrun.jp
+0.0.0.0 jfashop.net
+0.0.0.0 jilliancamwell.com
+0.0.0.0 jinjin-tv.net
+0.0.0.0 jjkopi.com
+0.0.0.0 jlisting.jp
+0.0.0.0 jonpoor.com
+0.0.0.0 jp.admob.com
+0.0.0.0 jp.at.atwola.com
+0.0.0.0 jp3adv-cdn.goldspotmedia.com
+0.0.0.0 jpassport.jp
+0.0.0.0 js-sec.indexww.com
+0.0.0.0 js-ssl.aaddcount.com
+0.0.0.0 js.8-starssp.net
+0.0.0.0 js.aaddcount.com
+0.0.0.0 js.ad-stir.com
+0.0.0.0 js.adflare.jp
+0.0.0.0 js.adnico.jp
+0.0.0.0 js.agkn.com
+0.0.0.0 js.astrsk.net
+0.0.0.0 js.blozoo.info
+0.0.0.0 js.blueblade.co.jp
+0.0.0.0 js.cocoad.jp
+0.0.0.0 js.colo2.jp
+0.0.0.0 js.dsp-socialgameinfo.com
+0.0.0.0 js.fout.jp
+0.0.0.0 js.gumgum.com
+0.0.0.0 js.impact.ne.jp
+0.0.0.0 js.isboost.co.jp
+0.0.0.0 js.juicyads.com
+0.0.0.0 js.kau.li
+0.0.0.0 js.medi-8.net
+0.0.0.0 js.mediad2.jp
+0.0.0.0 js.mediams.mb.softbank.jp
+0.0.0.0 js.monetize-ssp.com
+0.0.0.0 js.mtburn.com
+0.0.0.0 js.mulan.cloud
+0.0.0.0 js.nordot-connect.jp
+0.0.0.0 js.oct-pass.net
+0.0.0.0 js.octopuspop.com
+0.0.0.0 js.orca-pass.net
+0.0.0.0 js.our-will.com
+0.0.0.0 js.passaro-de-fogo.biz
+0.0.0.0 js.ptengine.com
+0.0.0.0 js.rating-widget.com
+0.0.0.0 js.revsci.net
+0.0.0.0 js.rfp.fout.jp
+0.0.0.0 js.spacenine.biz
+0.0.0.0 js.speead.jp
+0.0.0.0 js.sprout-ad.com
+0.0.0.0 js.toki-aiad.com
+0.0.0.0 js.w.inmobi.com
+0.0.0.0 js.wizeraz.net
+0.0.0.0 js1.nend.net
+0.0.0.0 js1.ziyu.net
+0.0.0.0 jsc.mgid.com
+0.0.0.0 jscdndel.com
+0.0.0.0 jsecoin.com
+0.0.0.0 juicyads.com
+0.0.0.0 k.zucks.net
+0.0.0.0 k77hof1z7k.com
+0.0.0.0 kaiu-marketing.com
+0.0.0.0 kakkoii.razil.jp
+0.0.0.0 kankokukopi.com
+0.0.0.0 kau.li
+0.0.0.0 ketchapp.org
+0.0.0.0 keywordlink3.xlisting.jp
+0.0.0.0 kikuku.net
+0.0.0.0 kiosked.com
+0.0.0.0 kochava.com
+0.0.0.0 kok.eroterest.net
+0.0.0.0 komachi.yomiuri.co.jp
+0.0.0.0 komostyle.com
+0.0.0.0 kotoran.com
+0.0.0.0 koukoku.red
+0.0.0.0 krxd.net
+0.0.0.0 ktai.pw
+0.0.0.0 kushyma.com
+0.0.0.0 l.betrad.com
+0.0.0.0 l.logly.co.jp
+0.0.0.0 ladsp.com
+0.0.0.0 lafondabr.com
+0.0.0.0 lamp-shade.net
+0.0.0.0 laptopscreen.jp
+0.0.0.0 lcs.livedoor.net
+0.0.0.0 leadin.com
+0.0.0.0 leaffi.jp
+0.0.0.0 likekopi.com
+0.0.0.0 link-a.net
+0.0.0.0 link.wetrackall.com
+0.0.0.0 linkage.kakaku.com
+0.0.0.0 linker.adsee.jp
+0.0.0.0 linkshare.com
+0.0.0.0 linkshare.ne.jp
+0.0.0.0 lisads.d2c.ne.jp
+0.0.0.0 livead.jp
+0.0.0.0 liveads.jp
+0.0.0.0 livedoor-plus.com
+0.0.0.0 livelog.biz
+0.0.0.0 livelyoffers.club
+0.0.0.0 liverail.com
+0.0.0.0 lkjy.net
+0.0.0.0 lmodr.biz
+0.0.0.0 loading-delivery2.com
+0.0.0.0 loadmill.com
+0.0.0.0 localytics.com
+0.0.0.0 lodeo-adnw.adtdp.com
+0.0.0.0 log000.goo.ne.jp
+0.0.0.0 logly.co.jp
+0.0.0.0 logping.exblog.jp
+0.0.0.0 logv2.r-oo.jp
+0.0.0.0 lois.nend.net
+0.0.0.0 lona.nend.net
+0.0.0.0 loopme.me
+0.0.0.0 louis-360.com
+0.0.0.0 lp.mp.mydas.mobi
+0.0.0.0 lp.mydas.mobi
+0.0.0.0 lp.vasta.co.jp
+0.0.0.0 lpdk.net
+0.0.0.0 lux-gokujo.com
+0.0.0.0 lveif.com
+0.0.0.0 lvk7.com
+0.0.0.0 lvnkad.com
+0.0.0.0 m-arata.com
+0.0.0.0 m.one.impact-ad.jp
+0.0.0.0 m.sancdn.net
+0.0.0.0 m1700.com
+0.0.0.0 ma-i2i.jp
+0.0.0.0 maad.maru.jp
+0.0.0.0 mahimeta.com
+0.0.0.0 maikiki.com
+0.0.0.0 maist.jp
+0.0.0.0 man-live.ru
+0.0.0.0 manga.boy.jp
+0.0.0.0 match.adsrvr.org
+0.0.0.0 match.seesaa.jp
+0.0.0.0 mathtag.com
+0.0.0.0 mb-click.jp
+0.0.0.0 mcgm.sakura.ne.jp
+0.0.0.0 mcnt.jp
+0.0.0.0 mctd22d-xfy4kdg18w8cmd9bvhsq.device.marketingcloudapis.com
+0.0.0.0 md.m-space.jp
+0.0.0.0 mdn2015x1.com
+0.0.0.0 measure.ameblo.jp
+0.0.0.0 medi-8.net
+0.0.0.0 media-api.maio.jp
+0.0.0.0 media-b.jp
+0.0.0.0 media-rep.com
+0.0.0.0 media.admob.com
+0.0.0.0 media.fc2.com
+0.0.0.0 media.gssp.asia
+0.0.0.0 media.mydas.mobi
+0.0.0.0 media.og-affiliate.com
+0.0.0.0 mediad.co.jp
+0.0.0.0 mediad2.jp
+0.0.0.0 mediaforge.com
+0.0.0.0 mediaid.click
+0.0.0.0 mediaweaver.jp
+0.0.0.0 mediba.jp
+0.0.0.0 medibaad.com
+0.0.0.0 methuenrestaurantweek.com
+0.0.0.0 metrics.mzstatic.com
+0.0.0.0 mgid.com
+0.0.0.0 microad.jp
+0.0.0.0 microad.net
+0.0.0.0 mikopi.com
+0.0.0.0 minero-proxy-01.now.sh
+0.0.0.0 minero-proxy-02.now.sh
+0.0.0.0 minero-proxy-03.now.sh
+0.0.0.0 mintj.com
+0.0.0.0 mjjbag78.com
+0.0.0.0 mk.ca-conv.amoad.com
+0.0.0.0 mmaaxx.com
+0.0.0.0 mmoframes.com
+0.0.0.0 moatads.com
+0.0.0.0 mobile-android.lfstmedia.com
+0.0.0.0 mobile.juicyads.com
+0.0.0.0 mobileads.msn.com
+0.0.0.0 mobpushup.com
+0.0.0.0 mobylog.jp
+0.0.0.0 moncler.onlineshop.jp.net
+0.0.0.0 monclerdown2014.com
+0.0.0.0 monerominer.rocks
+0.0.0.0 moradu.com
+0.0.0.0 mortchiropractic.com
+0.0.0.0 mov-c.appli-info.com
+0.0.0.0 movie-wiki.net
+0.0.0.0 moviegate1.net
+0.0.0.0 mreco0.jp
+0.0.0.0 msaletoo.com
+0.0.0.0 msend.microad.jp
+0.0.0.0 msg.simeji.baidu.jp
+0.0.0.0 mtburn.com
+0.0.0.0 mttag.com
+0.0.0.0 mucu.jp
+0.0.0.0 multiquicks.net
+0.0.0.0 mvpnba.com
+0.0.0.0 mxmkitchen.com
+0.0.0.0 mxvp-ad-config-prod-1.zenmxapps.com
+0.0.0.0 mxvp-feature-toggle-prod-1.zenmxapps.com
+0.0.0.0 my-softbank-jp.com 
+0.0.0.0 my.mobfox.com
+0.0.0.0 mybbc-analytics.files.bbci.co.uk
+0.0.0.0 mybgbgclojp.com
+0.0.0.0 mycdn2.co
+0.0.0.0 mydas.mobi
+0.0.0.0 mysoftbank-jp.com 
+0.0.0.0 n-ad.work
+0.0.0.0 n.afnet.jp
+0.0.0.0 n.pc1ads.com
+0.0.0.0 n4061ad.jp.doubleclick.net
+0.0.0.0 nakanohito.jp
+0.0.0.0 natural-nine.jp
+0.0.0.0 nend.net
+0.0.0.0 netdreamersad.durasite.net
+0.0.0.0 newzia.jp
+0.0.0.0 nex8.net
+0.0.0.0 next-channel.xyz
+0.0.0.0 nkis.nikkei.com
+0.0.0.0 nmejrb.com
+0.0.0.0 nr-data.net
+0.0.0.0 nrelievedbrand.com
+0.0.0.0 nspt.unitag.jp
+0.0.0.0 nutrired.org
+0.0.0.0 nw.ads.doko.jp
+0.0.0.0 nxcount.com
+0.0.0.0 oclaserver.com
+0.0.0.0 oct-pass.net
+0.0.0.0 octopuspop.com
+0.0.0.0 odnlj.snap-affairs.com
+0.0.0.0 officehelptogo.com
+0.0.0.0 ok-outlet.com
+0.0.0.0 omotenashi.cygames.jp
+0.0.0.0 omt.shinobi.jp
+0.0.0.0 omtrdc.net
+0.0.0.0 onclickads.net
+0.0.0.0 onclickmega.com
+0.0.0.0 onclicktop.com
+0.0.0.0 onclkds.com
+0.0.0.0 oneminuteplayfestival.org
+0.0.0.0 online-dn.com
+0.0.0.0 onyxalliance.org
+0.0.0.0 op.searchteria.co.jp
+0.0.0.0 open8.com
+0.0.0.0 open8video.blob.core.windows.net
+0.0.0.0 openx.hamarepo.com
+0.0.0.0 openx.net
+0.0.0.0 optag.searchteria.co.jp
+0.0.0.0 optimize.adpushup.com
+0.0.0.0 osakadepo.com
+0.0.0.0 osiete-k.com
+0.0.0.0 out.tubecorporate.com
+0.0.0.0 outbrain.com
+0.0.0.0 outtogetme.com
+0.0.0.0 ov.yahoo.co.jp
+0.0.0.0 overlay.top
+0.0.0.0 owb101.goo.ne.jp
+0.0.0.0 owldata.com
+0.0.0.0 ozkaltd.com
+0.0.0.0 p.amoad.com
+0.0.0.0 p.asks.jp
+0.0.0.0 p.multiquicks.net
+0.0.0.0 p.permalink-system.com
+0.0.0.0 p.rfihub.com
+0.0.0.0 pagead-googlehosted.l.google.com
+0.0.0.0 pagead2.googleadservices.com
+0.0.0.0 pagead2.googlesyndication.com
+0.0.0.0 palazzogrimani.org
+0.0.0.0 partner.become.co.jp
+0.0.0.0 partner.googleadservices.com
+0.0.0.0 pc.clickmedias.info
+0.0.0.0 pc.tunnel-vision.info
+0.0.0.0 pcmax.jp
+0.0.0.0 penta.a.one.impact-ad.jp
+0.0.0.0 peppertreefrosty.com
+0.0.0.0 permalink-system.com
+0.0.0.0 petametrics.com
+0.0.0.0 pfx.sma-clsystem.info
+0.0.0.0 pickgolfup.com
+0.0.0.0 pink.clicktx.jp
+0.0.0.0 pixel.mathtag.com
+0.0.0.0 pixel.tapad.com
+0.0.0.0 pixel.wp.com
+0.0.0.0 pixon.ads-pixiv.net
+0.0.0.0 play.entretenimientolz.com
+0.0.0.0 playtune.info
+0.0.0.0 pokoran.com
+0.0.0.0 polymorphicads.jp
+0.0.0.0 popads.net
+0.0.0.0 popcash.net
+0.0.0.0 porno-tv.com
+0.0.0.0 potedly.co
+0.0.0.0 poweredbyliquidfire.mobi
+0.0.0.0 ppc-direct.com
+0.0.0.0 ppgcm.profilepassport.jp
+0.0.0.0 ppoi.org
+0.0.0.0 pranking.ziyu.net
+0.0.0.0 pranking10.ziyu.net
+0.0.0.0 pranking11.ziyu.net
+0.0.0.0 pranking12.ziyu.net
+0.0.0.0 pranking2.ziyu.net
+0.0.0.0 pranking3.ziyu.net
+0.0.0.0 pranking4.ziyu.net
+0.0.0.0 pranking5.ziyu.net
+0.0.0.0 pranking6.ziyu.net
+0.0.0.0 pranking7.ziyu.net
+0.0.0.0 pranking8.ziyu.net
+0.0.0.0 pranking9.ziyu.net
+0.0.0.0 preaf-ad.jp
+0.0.0.0 preaf.jp
+0.0.0.0 prestoris.com
+0.0.0.0 primead.jp
+0.0.0.0 prism.pandora.tv
+0.0.0.0 problem-detection.info
+0.0.0.0 product.adingo.jp.eimg.jp
+0.0.0.0 progressive.lp.mydas.mobi
+0.0.0.0 projectpoi.com
+0.0.0.0 promotionalads.yahoo.co.jp
+0.0.0.0 proparm.jp
+0.0.0.0 propeller-tracking.com
+0.0.0.0 prscripts.com
+0.0.0.0 ps-jp.amazon-adsystem.com
+0.0.0.0 ps-us.amazon-adsystem.com
+0.0.0.0 pszsri.com
+0.0.0.0 ptengine.com
+0.0.0.0 ptengine.jp
+0.0.0.0 pubads.g.doubleclick.net
+0.0.0.0 public.adgger.jp
+0.0.0.0 public.astrsk.net
+0.0.0.0 public.fam-8.com
+0.0.0.0 puhtml.com
+0.0.0.0 punyu01.shard.jp
+0.0.0.0 puserving.com
+0.0.0.0 push7.jp
+0.0.0.0 pushance.com
+0.0.0.0 pussl48.com
+0.0.0.0 pv4u.com
+0.0.0.0 px.a8.net
+0.0.0.0 qlipsodigital.checkm8.com
+0.0.0.0 quant.jp
+0.0.0.0 quantcast.com
+0.0.0.0 quantserve.com
+0.0.0.0 r.edge.inmobicdn.com
+0.0.0.0 r.profilepassport.jp
+0.0.0.0 r.w.inmobi.com
+0.0.0.0 rakuprop.net
+0.0.0.0 rankc1.apserver.net
+0.0.0.0 ranking.infocart.jp
+0.0.0.0 ranking.kuruten.jp
+0.0.0.0 ranklet.come.cc
+0.0.0.0 rayjump.com
+0.0.0.0 rc.i2i.jp
+0.0.0.0 rc2.i2i.jp
+0.0.0.0 rc3.i2i.jp
+0.0.0.0 rc4.i2i.jp
+0.0.0.0 rc5.i2i.jp
+0.0.0.0 rc6.i2i.jp
+0.0.0.0 rc7.i2i.jp
+0.0.0.0 rc8.i2i.jp
+0.0.0.0 rc9.i2i.jp
+0.0.0.0 rcm-fe.amazon-adsystem.com
+0.0.0.0 rcm-jp.amazon.co.jp
+0.0.0.0 rcm.shinobi.jp
+0.0.0.0 rd.rakuten.co.jp
+0.0.0.0 rec1.smt.docomo.ne.jp
+0.0.0.0 red.hatena.ne.jp
+0.0.0.0 red.st-hatena.com
+0.0.0.0 red3.hatena.ne.jp
+0.0.0.0 redge-a.akamaihd.net
+0.0.0.0 redirects.ero-advertising.com
+0.0.0.0 ref.ad-brix.com
+0.0.0.0 register.appsflyer.com
+0.0.0.0 remoraimage.xlisting.jp
+0.0.0.0 renewingfaces.com
+0.0.0.0 rep.exblog.jp
+0.0.0.0 reporo.net
+0.0.0.0 report2.ziyu.net
+0.0.0.0 repurikakamire.com
+0.0.0.0 ressp.net
+0.0.0.0 resultplus.jp
+0.0.0.0 revsci.net
+0.0.0.0 rinad.jp
+0.0.0.0 ro.x0.com
+0.0.0.0 robertsguide.com
+0.0.0.0 rocks.io
+0.0.0.0 rokushiki.nefficient.jp
+0.0.0.0 rossoad.com
+0.0.0.0 rot0.a8.net
+0.0.0.0 rot1.a8.net
+0.0.0.0 rot2.a8.net
+0.0.0.0 rot3.a8.net
+0.0.0.0 rot4.a8.net
+0.0.0.0 rot5.a8.net
+0.0.0.0 rot6.a8.net
+0.0.0.0 rot7.a8.net
+0.0.0.0 rot8.a8.net
+0.0.0.0 rot9.a8.net
+0.0.0.0 rpc-php.trafficfactory.biz
+0.0.0.0 rranking.ziyu.net
+0.0.0.0 rranking10.ziyu.net
+0.0.0.0 rranking11.ziyu.net
+0.0.0.0 rranking12.ziyu.net
+0.0.0.0 rranking13.ziyu.net
+0.0.0.0 rranking14.ziyu.net
+0.0.0.0 rranking15.ziyu.net
+0.0.0.0 rranking2.ziyu.net
+0.0.0.0 rranking3.ziyu.net
+0.0.0.0 rranking4.ziyu.net
+0.0.0.0 rranking5.ziyu.net
+0.0.0.0 rranking6.ziyu.net
+0.0.0.0 rranking7.ziyu.net
+0.0.0.0 rranking8.ziyu.net
+0.0.0.0 rranking9.ziyu.net
+0.0.0.0 rss-loader.com
+0.0.0.0 rss.pazudora-friend.com
+0.0.0.0 rt.gsspat.jp
+0.0.0.0 rt.rtoaster.jp
+0.0.0.0 rtb.appintop.com
+0.0.0.0 rtb.nativeads.com
+0.0.0.0 rubiconproject.com
+0.0.0.0 run-syndicate.com
+0.0.0.0 rws.a8.net
+0.0.0.0 s-adserver.cxad.cxense.com
+0.0.0.0 s-cm.send.microad.jp
+0.0.0.0 s-cs.send.microad.jp
+0.0.0.0 s.f1.impact-ad.jp
+0.0.0.0 s.liveads.jp
+0.0.0.0 s.net-public.com
+0.0.0.0 s.pagoda56.com
+0.0.0.0 s.priget.jp
+0.0.0.0 s.pubmine.com
+0.0.0.0 s.sh.adingo.jp
+0.0.0.0 s.yjtag.jp
+0.0.0.0 s0.2mdn.net
+0.0.0.0 s01.nowvisitors.com
+0.0.0.0 s1.aspservice.jp
+0.0.0.0 s1.yicha.jp
+0.0.0.0 s11.j-a-net.jp
+0.0.0.0 s13.j-a-net.jp
+0.0.0.0 s2.nend.net
+0.0.0.0 s3-analytics-events.easybrain.com
+0.0.0.0 s3.buysellads.com
+0.0.0.0 s3.mobile.val.jp
+0.0.0.0 s7.addthis.com
+0.0.0.0 safe.urgent--alert.com
+0.0.0.0 sakuraset.top
+0.0.0.0 sale8899.com
+0.0.0.0 sankei2ad.durasite.net
+0.0.0.0 sbs-ad.com
+0.0.0.0 scdn.cxense.com
+0.0.0.0 scripts.kiosked.com
+0.0.0.0 sda.seesaa.jp
+0.0.0.0 sdk.ad.smaato.net
+0.0.0.0 sdkm.w.inmobi.com
+0.0.0.0 searchteria.co.jp
+0.0.0.0 secure.calcch.com
+0.0.0.0 securepubads.g.doubleclick.net
+0.0.0.0 seedapp-creative.s3.amazonaws.com
+0.0.0.0 sem.searchteria.co.jp
+0.0.0.0 send.microad.jp
+0.0.0.0 serve.popads.net
+0.0.0.0 serving-sys.com
+0.0.0.0 sexy-ch.com
+0.0.0.0 sg.i2i.jp
+0.0.0.0 sh.adingo.jp
+0.0.0.0 sh.i2i.jp
+0.0.0.0 sh.zucks.net
+0.0.0.0 sharethrough.com
+0.0.0.0 shisuh.com
+0.0.0.0 shop-sis.com
+0.0.0.0 shopapi.ranking.rakuten.co.jp
+0.0.0.0 showads.pubmatic.com
+0.0.0.0 simplereach.com
+0.0.0.0 sin.creativecdn.com
+0.0.0.0 sirokad.net
+0.0.0.0 skimresources.com
+0.0.0.0 smaad.jp
+0.0.0.0 smac-ssp.com
+0.0.0.0 smart-ad.sakura.ne.jp
+0.0.0.0 smart-c.jp
+0.0.0.0 smartaccess.biz
+0.0.0.0 smartcanvas.net
+0.0.0.0 smartnews-ads.com
+0.0.0.0 smetn.com
+0.0.0.0 smopy.com
+0.0.0.0 sneakerheadclub.com
+0.0.0.0 sneakersjapanu.com
+0.0.0.0 snicases.com
+0.0.0.0 socdm.com
+0.0.0.0 social-runner.net
+0.0.0.0 solty.biz
+0.0.0.0 soma.smaato.net
+0.0.0.0 soraad.jp
+0.0.0.0 sp.adingo.jp.eimg.jp
+0.0.0.0 sp.clickmedias.info
+0.0.0.0 sp.eroido.jp
+0.0.0.0 sp.gmossp-sp.jp
+0.0.0.0 sp.preaf.jp
+0.0.0.0 spacenine.biz
+0.0.0.0 spad.i-mobile.co.jp
+0.0.0.0 spadp.i-mobile.co.jp
+0.0.0.0 spadpc2.i-mobile.co.jp
+0.0.0.0 spadpc3.i-mobile.co.jp
+0.0.0.0 spaf.jp
+0.0.0.0 spap.adingo.jp.eimg.jp
+0.0.0.0 spapi.i-mobile.co.jp
+0.0.0.0 spcdnsp.i-mobile.co.jp
+0.0.0.0 spcnv.i-mobile.co.jp
+0.0.0.0 spdeliver.i-mobile.co.jp
+0.0.0.0 spdeliverp.i-mobile.co.jp
+0.0.0.0 speead.jp
+0.0.0.0 speeddtc.com
+0.0.0.0 speee-ad.akamaized.net
+0.0.0.0 spmeasure.i-mobile.co.jp
+0.0.0.0 spnet2-1.i-mobile.co.jp
+0.0.0.0 spnet33.i-mobile.co.jp
+0.0.0.0 spnet5.i-mobile.co.jp
+0.0.0.0 sportscatchup.com
+0.0.0.0 sportseve.com
+0.0.0.0 spot-01.atas.io
+0.0.0.0 spot-01.trackingpro.pro
+0.0.0.0 spotx.tv
+0.0.0.0 spotxchange-a.akamaihd.net
+0.0.0.0 sprout-ad.com
+0.0.0.0 sprout-ad.genieesspv.jp
+0.0.0.0 spsvc5.i-mobile.co.jp
+0.0.0.0 spvsc.send.microad.jp
+0.0.0.0 sr.i2i.jp
+0.0.0.0 srt-srv.xlisting.jp
+0.0.0.0 srv.bebi.com
+0.0.0.0 srv1.aaacompany.net
+0.0.0.0 ssend.microad.jp
+0.0.0.0 ssl-google-analytics.l.google.com
+0.0.0.0 ssl.socdm.com
+0.0.0.0 ssl.webtracker.jp
+0.0.0.0 ssp-sync.i-mobile.co.jp
+0.0.0.0 sspintrafmsmt.com
+0.0.0.0 st.bebi.com
+0.0.0.0 stab.thench.net
+0.0.0.0 static-cdn.ashleyrnadison.com
+0.0.0.0 static.a-ads.com
+0.0.0.0 static.ad-lancers.jp
+0.0.0.0 static.adgger.jp
+0.0.0.0 static.adroute.focas.jp
+0.0.0.0 static.adzerk.net
+0.0.0.0 static.affiliate.rakuten.co.jp
+0.0.0.0 static.criteo.net
+0.0.0.0 static.doubleclick.net
+0.0.0.0 static.parsely.com
+0.0.0.0 static.share-videos.se
+0.0.0.0 static.zucks.net.zimg.jp
+0.0.0.0 stats.atrl.co
+0.0.0.0 stats.g.doubleclick.net
+0.0.0.0 stats.wordpress.com
+0.0.0.0 stats.wp.com
+0.0.0.0 statsp.fpop.net
+0.0.0.0 steadypaddling.com
+0.0.0.0 stimg.iand2ch.net
+0.0.0.0 stimg.thench.net
+0.0.0.0 stimgc.iand2ch.net
+0.0.0.0 stimgc.thench.net
+0.0.0.0 storecor.net
+0.0.0.0 streamjs.investing.com
+0.0.0.0 styleja.com
+0.0.0.0 sumapo.org
+0.0.0.0 suo.lp.mydas.mobi
+0.0.0.0 swcs.jp
+0.0.0.0 switch-app.net
+0.0.0.0 sy.ameblo.jp
+0.0.0.0 sync-dsp.ad-m.asia
+0.0.0.0 sync-tapi.admatrix.jp
+0.0.0.0 sync.ad-stir.com
+0.0.0.0 sync.adap.tv
+0.0.0.0 sync.aralego.com
+0.0.0.0 sync.fout.jp
+0.0.0.0 sync.shinobi.jp
+0.0.0.0 syndication.exdynsrv.com
+0.0.0.0 syndication.exoclick.com
+0.0.0.0 syndication.exosrv.com
+0.0.0.0 system.litaheart.com
+0.0.0.0 t.82comb.net
+0.0.0.0 t.afi-b.com
+0.0.0.0 t.appsflyer.com
+0.0.0.0 t.felmat.net
+0.0.0.0 t.net-ap19.stream
+0.0.0.0 taboola.com
+0.0.0.0 tacoda.net
+0.0.0.0 tag.nifty.com
+0.0.0.0 tags.h12-media.com
+0.0.0.0 tanganrss.com
+0.0.0.0 tapjoyads.com
+0.0.0.0 tapone.jp
+0.0.0.0 taponejs-184e.kxcdn.com
+0.0.0.0 taxel.jp
+0.0.0.0 tcs-asp.net
+0.0.0.0 tds-01.atas.io
+0.0.0.0 teads.tv
+0.0.0.0 techstats.net
+0.0.0.0 teddyni.com
+0.0.0.0 text.j-a-net.jp
+0.0.0.0 tg.socdm.com
+0.0.0.0 tharbadir.com
+0.0.0.0 tm.r-ad.ne.jp
+0.0.0.0 tm1.hoiplay.com
+0.0.0.0 tm2.r-ad.ne.jp
+0.0.0.0 tools.clicktx.jp
+0.0.0.0 tools.gikotena.net
+0.0.0.0 top-kopi.net
+0.0.0.0 toryburchoutlet.info
+0.0.0.0 tr.adplatform.jp
+0.0.0.0 trace.690.co
+0.0.0.0 tracer.a-cast.jp
+0.0.0.0 tracer.jp
+0.0.0.0 track.appsflyer.com
+0.0.0.0 track.bannerbridge.net
+0.0.0.0 track.raisingapps.com
+0.0.0.0 track.tenjin.io
+0.0.0.0 tracker.bt.uol.com.br
+0.0.0.0 tracker.iws.vc
+0.0.0.0 tracker.kantan-access.com
+0.0.0.0 tracker.mca-analytics.com
+0.0.0.0 tracker.publico.pt
+0.0.0.0 tracker.remp.impresa.pt
+0.0.0.0 trackfeed.com
+0.0.0.0 tracking-server-prod-1.zenmxapps.com
+0.0.0.0 tracking.yohoads.com
+0.0.0.0 trackword.net
+0.0.0.0 tradedoubler.com
+0.0.0.0 trafficfactory.biz
+0.0.0.0 trafficgate.net
+0.0.0.0 traffichaus.com
+0.0.0.0 trafficjunky.net
+0.0.0.0 trafficstars.com
+0.0.0.0 trends.revcontent.com
+0.0.0.0 trj.valuecommerce.com
+0.0.0.0 trw12.com
+0.0.0.0 tsyndicate.com
+0.0.0.0 turn.com
+0.0.0.0 uac.advertising.com
+0.0.0.0 umamistreet.analytics.qlook.net
+0.0.0.0 umeng.co
+0.0.0.0 umeng.com
+0.0.0.0 uncn.jp
+0.0.0.0 unifomushop.com
+0.0.0.0 unitedblades.co.jp
+0.0.0.0 unityads.unity3d.com
+0.0.0.0 unthem.com
+0.0.0.0 userdive.com
+0.0.0.0 usrattr.ameba.jp
+0.0.0.0 v-wrd.com
+0.0.0.0 v2st.shinobi.jp
+0.0.0.0 valuecommerce.ne.jp
+0.0.0.0 vanlai.com
+0.0.0.0 vebadu.com
+0.0.0.0 velocecdn.com
+0.0.0.0 vi-serve.com
+0.0.0.0 vidcpm.com
+0.0.0.0 video.unrulymedia.com
+0.0.0.0 vinushka.xsrv.jp
+0.0.0.0 vizury.com
+0.0.0.0 vsc.send.microad.jp
+0.0.0.0 vuittonu.com
+0.0.0.0 vungle.com
+0.0.0.0 w.inmobi.com
+0.0.0.0 w.zenback.jp
+0.0.0.0 wa-track.com
+0.0.0.0 watch9.com
+0.0.0.0 wearelovelive.com
+0.0.0.0 web.adblade.com
+0.0.0.0 web.stati.bid
+0.0.0.0 webmine.cz
+0.0.0.0 webtracker.jp
+0.0.0.0 webtrackerplus.com
+0.0.0.0 webtrendslive.com
+0.0.0.0 whos.amung.us
+0.0.0.0 widget.blogram.jp
+0.0.0.0 widget.iid-network.jp
+0.0.0.0 widget.zenback.jp
+0.0.0.0 widgets.amung.us
+0.0.0.0 widgets.outbrain.com
+0.0.0.0 wiserapps.site
+0.0.0.0 wisteria-js.excite.co.jp
+0.0.0.0 wmedia.adk2x.com
+0.0.0.0 wms.assoc-amazon.jp
+0.0.0.0 wpc.32DF9.rhocdn.net
+0.0.0.0 ws-fe.amazon-adsystem.com
+0.0.0.0 ws.amazon.co.jp
+0.0.0.0 ws.assoc-amazon.jp
+0.0.0.0 wt.adctrl.com
+0.0.0.0 www.a-pagerank.net
+0.0.0.0 www.adcash.com
+0.0.0.0 www.adgger.jp
+0.0.0.0 www.af-mark.jp
+0.0.0.0 www.affiliate-b.com
+0.0.0.0 www.afi-b.com
+0.0.0.0 www.agkn.com
+0.0.0.0 www.aid-ad.jp
+0.0.0.0 www.antennash.com
+0.0.0.0 www.assoc-amazon.jp
+0.0.0.0 www.ba8.jp
+0.0.0.0 www.bcloudhost.com
+0.0.0.0 www.buzzimpress.jp
+0.0.0.0 www.clicksgear.com
+0.0.0.0 www.clicktx.jp
+0.0.0.0 www.cyber-ad01.cc
+0.0.0.0 www.doubleclick.ne.jp
+0.0.0.0 www.g-af.com
+0.0.0.0 www.gamefeat.net
+0.0.0.0 www.girlz-high.com
+0.0.0.0 www.googletagservices.com
+0.0.0.0 www.idol-dvd.com
+0.0.0.0 www.image-rentracks.com
+0.0.0.0 www.infotop.jp
+0.0.0.0 www.internet-ps.com
+0.0.0.0 www.mmaaxx.com
+0.0.0.0 www.motionlink.jp
+0.0.0.0 www.onclickpredictiv.com
+0.0.0.0 www.online-dn.com
+0.0.0.0 www.papy.co.jp
+0.0.0.0 www.ppc-direct.com
+0.0.0.0 www.queen-casino.info
+0.0.0.0 www.rentracks.jp
+0.0.0.0 www.rihoworld.com
+0.0.0.0 www.rss141.com
+0.0.0.0 www.sexpixbox.com
+0.0.0.0 www.store-mix.com
+0.0.0.0 www.sumapo.org
+0.0.0.0 www.terraclicks.com
+0.0.0.0 www.textad.net
+0.0.0.0 www.trackword.biz
+0.0.0.0 www.ucchari.com
+0.0.0.0 www10.a8.net
+0.0.0.0 www11.a8.net
+0.0.0.0 www12.a8.net
+0.0.0.0 www12.moba8.net
+0.0.0.0 www13.a8.net
+0.0.0.0 www13.moba8.net
+0.0.0.0 www14.a8.net
+0.0.0.0 www14.moba8.net
+0.0.0.0 www15.a8.net
+0.0.0.0 www15.moba8.net
+0.0.0.0 www16.a8.net
+0.0.0.0 www16.moba8.net
+0.0.0.0 www17.a8.net
+0.0.0.0 www17.moba8.net
+0.0.0.0 www18.a8.net
+0.0.0.0 www18.moba8.net
+0.0.0.0 www19.a8.net
+0.0.0.0 www19.moba8.net
+0.0.0.0 www2.a-c-engine.com
+0.0.0.0 www20.a8.net
+0.0.0.0 www20.moba8.net
+0.0.0.0 www21.a8.net
+0.0.0.0 www21.moba8.net
+0.0.0.0 www22.a8.net
+0.0.0.0 www22.moba8.net
+0.0.0.0 www23.a8.net
+0.0.0.0 www23.moba8.net
+0.0.0.0 www24.a8.net
+0.0.0.0 www24.moba8.net
+0.0.0.0 www25.a8.net
+0.0.0.0 www25.moba8.net
+0.0.0.0 www26.a8.net
+0.0.0.0 www26.moba8.net
+0.0.0.0 www27.a8.net
+0.0.0.0 www27.moba8.net
+0.0.0.0 www28.a8.net
+0.0.0.0 www28.moba8.net
+0.0.0.0 www29.a8.net
+0.0.0.0 www29.moba8.net
+0.0.0.0 www3.smartadserver.com
+0.0.0.0 www35.glam.com
+0.0.0.0 wwwpromoter.com
+0.0.0.0 x-lift.jp
+0.0.0.0 x-storage-a1.cir.io
+0.0.0.0 x3.shinobi.jp
+0.0.0.0 x8.sarashi.com
+0.0.0.0 x9.shinobi.jp
+0.0.0.0 xa.shinobi.jp
+0.0.0.0 xlisting.jp
+0.0.0.0 xlivedoor.com
+0.0.0.0 xmax.jp
+0.0.0.0 xml.affiliate.rakuten.co.jp
+0.0.0.0 xn--zuzy24d.co
+0.0.0.0 xseed-digital.jp
+0.0.0.0 xxlargepop.com
+0.0.0.0 y.one.impact-ad.jp
+0.0.0.0 yads.c.yimg.jp
+0.0.0.0 yads.yahoo.co.jp
+0.0.0.0 yahhooo.net
+0.0.0.0 yeas.yahoo.co.jp
+0.0.0.0 ylx-1.com
+0.0.0.0 ysloutletbags.com
+0.0.0.0 yuibo.com
+0.0.0.0 z.moatads.com
+0.0.0.0 zedo.com
+0.0.0.0 zemanta.com
+0.0.0.0 zenback.jp
+0.0.0.0 ziyu.net
+0.0.0.0 zucks.net
+! Title: LWJ's black list
+! Last modified: 2024-8-27 09:05
+!
+!酷狗
+||adsfileretry.service.kugou.com
+||ads.service.kugou.com
+||adserviceretry.kglink.cn
+||adserviceretry.kugou.com
+!
+!视频
+||api.tv.sohu.com
+||lives.l.qq.com
+||m.aty.sohu.com
+||py.da.mgtv.com
+||qc.hd.sohu.com.cn
+||t7z.cupid.iqiyi.com
+||y.da.hunantv.com
+!
+!UC
+||vs1.szcu.u3.ucweb.com^
+||vs2.bjct.u3.ucweb.com^
+||vs2.bjct.u3.ucweb.com^$important
+||track.uc.cn^
+||track.uc.cn^$important
+!
+!腾讯系
+||minorshort.weixin.qq.com/mmtls^$app=com.tencent.mm
+||mp.weixin.qq.com/mp/advertisement^
+||mp.weixin.qq.com/mp/getappmsgad^
+||qqpublic.qpic.cn
+||android.rqd.qq.com
+||pingfore.qq.com^$app=com.tencent.mm
+||mp.weixin.qq.com/mp/getappmsgad^
+||mp.weixin.qq.com/mp/advertisement^
+!
+!其他杂项
+||_services._dns-sd._udp.local
+||feedback.71.am
+||img3.funshion.com
+||irs01.com
+||*martrix_bbs.gif
+||*martrix_bbs.jpg
+||01bz
+||4r.c691t.cn
+||buyujj.club^$important
+||dioimg.net^$important
+||ed.g2q3e.cn^$important
+||extshort.weixin.qq.com/mmtls^$app=com.tencent.mm
+||jianzhi456.com^$important
+||jingwoxin.com^$important
+||m.dpisfzv.cn
+||diyibanzhu
+||mao.1f866.com^$important
+||nz04com.com^$important
+||oimageb7.ydstatic.com^$important
+||packet.cf^$important
+||v.jingwoxin.com/huobao/2114/index.html^$important
+||v.jingwoxin.com^$important
+||www.qtlianmeng.com
+||www.sxeimg.com^$important
+||xiaoluoyl.com^$important
+||bbs.sxshczs.cn^$important
+||re.fddcpxg.cn^$important
+!
+!一些奇怪的大量请求
+||5hz.org^$important
+||pizzaseo.com^$important
 
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060059-HHR 1798203526 3407785669</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+!
+!各种奇葩色情广告
+||21511.ua96.com
+||inews.gtimg.com
+||cbu01.alicdn.com/img/ibank/*
+||tyc20202.com^$important
+||tu2.jinpaigz.com
+||o.fwmdafm.cn^$important
+||www.b0fe2304c355.com^$important
+||sdk.nouzhu.cn
+||l.infwd.xyz
+||mo.umlzk.xyz^$important
+||eo.umlzk.xyz^$important
+||f.gxrwc.xyz^$important
+||d.rzskdw.cn^$important
+||l.infwd.xyz
+||mo.umlzk.xyz^$important
+||eo.umlzk.xyz^$important
+||l.pnsblw.cn^$important
+||diyibanzhu^$important
+||f.gxrwc.xyz^$important
+||l.pnsblw.cn
+||ll.axyim.cn^$important
+||kr.axyqd.cn^$important
+||sdk.nouzhu.cn
+||l.infwd.xyz
+||mo.umlzk.xyz^$important
+||eo.umlzk.xyz^$important
+||f.gxrwc.xyz^$important
+||d.rzskdw.cn^$important
+||l.pnsblw.cn^$important
+||ll.axyim.cn^$important
+||open.lalanuz.cn^$important
+||kr.axyqd.cn^$important
+||dybz^$important
+||m.nnhtf.cn^$important
+||kr.axyqd.cn^$important
+||fpbbdx2.bmcx.com^$important
+||fpbbdx1.bmcx.com^$important
+||2708mc.bo2cdk.com^$important
+||7663caf8d231fa527wm.cc1tph.com^$important
+||1.b6beu5b6.cc^$important
+||cstj.sejie008.xyz^$important
+||14370.net^$important
+||www.mt144ti.vip^$important
+||edd26.yingguo996.com^$important
+||bujo439.xn--qprw1e7zgh30b1b3a.xn--55qx5d^$important
+||auai2951.xn--oor702fa592u.com^$important
+||2708tc.cw060d.com^$important
+||002d91b34425d7227wt.1yvcx5.com^$important
+||dybz*
+||banzhu*
 
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200078-BUR 1798203526 1785589441</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+!其他人分享的酷安广告域名
+||dm-hl.toutiao.com
+||dm-lq.toutiao.com
+||access1.tpns.tencent.com
+||dm.toutiao.com
+||log.tpns.tencent.com
+||ether-pack.pangolin-sdk-toutiao.com
+||mssdk-bu.bytedance.com
+||api-access.pangolin-sdk-toutiao.com
+||ug.snssdk.com
+||p6-be-pack-sign.pglstatp-toutiao.com
+||p9-be-pack-sign.pglstatp-toutiao.com
+||log-api.pangolin-sdk-toutiao.com
+||sdk.e.qq.com
+||tnc3-bjlgy.snssdk.com
+||toblog.ctobsnssdk.com
+||v6-be-pack.pglstatp-toutiao.com
+||sf6-be-pack.pglstatp-toutiao.com
+||sf3-be-pack.pglstatp-toutiao.com
+||tobapplog.ctobsnssdk.com
+||c.sayhi.360.cn
+||ulogs.umeng.com
+||tnc3-alisc1.snssdk.com
+||dm.bytedance.com
+||pangolin.snssdk.com
+||tnc3-aliec2.snssdk.com
+||p26-be-pack-sign.pglstatp-toutiao.com
+||api-access.pangolin-sdk-toutiao-b.com
+||mssdk-bu.snssdk.com
+||aaid.umeng.com
+||img14.360buyimg.com
+||i.snssdk.com
+||is.snssdk.com
+||extlog.snssdk.com
+||sf3-ttcdn-tos.pstatp.com
+||bds.snssdk.com
+||dig.bdurl.net
+||sfl-fe-tos.pglstatp-toutiao.com
+||sf1-be-pack.pglstatp-toutiao.com
+||sf3-fe-tos.pglstatp-toutiao.com
+||s3-fe-scm.pglstatp-toutiao.com
+||s3a.pstatp.com
+||log-api.pangolin-sdk-toutiao-b.com
 [Adblock Plus]
 ! Title: HaGeZi's Encrypted DNS/VPN/Tor/Proxy Bypass - stop people from sneaking around your DNS!
 ! Description: Prevent methods to bypass your DNS, blocks encrypted DNS, VPN, Tor, Proxies.
@@ -241958,10 +243817,10 @@
 ! Issues: https://github.com/hagezi/dns-blocklists/issues
 ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 25 Dec 2026 08:02 UTC
-! Version: 2026.1225.0802.37
+! Last modified: 25 Dec 2026 15:17 UTC
+! Version: 2026.1225.1517.21
 ! Syntax: AdBlock
-! Number of entries: 15416
+! Number of entries: 15422
 !
 ||ss.0001.xyz^
 ||ns.00dani.me^
@@ -242105,7 +243964,6 @@
 ||dns.aaflalo.me^
 ||dns-gcp.aaflalo.me^
 ||dns-nyc.aaflalo.me^
-||dl.aapks.app^
 ||dns.apple.com.v.aaplimg.com^
 ||doh-dns-apple-com.v.aaplimg.com^
 ||dns.aaronplayzgaming.com^
@@ -242177,6 +244035,7 @@
 ||uraniferous.luminiferous.abrdns.com^
 ||yarak.luminiferous.abrdns.com^
 ||anything.mathhomework.abrdns.com^
+||mohsen.mci.abrdns.com^
 ||candle.registration.abrdns.com^
 ||car.registration.abrdns.com^
 ||carry.registration.abrdns.com^
@@ -242392,9 +244251,7 @@
 ||dot1.appliedprivacy.net^
 ||iron-dot-cobalt-antenna-219709.appspot.com^
 ||vpn.appsverse.com^
-||94.184.32.101.aprawood.ir^
 ||212.108.98.105.aprawood.ir^
-||94.184.39.8.aprawood.ir^
 ||x.aptlive.org^
 ||dns.aquilenet.fr^
 ||doh.archuser.org^
@@ -242585,7 +244442,6 @@
 ||vps01.bbhc.xyz^
 ||dns.bcel.email^
 ||httpdns.bcelive.com^
-||strait-of-hormuz.ir.bcsadwtgd.info^
 ||www-proxy.bdplab.cc^
 ||dns.beardic.cn^
 ||dns.home.beckett.io^
@@ -242682,7 +244538,6 @@
 ||geometry.islife.bostoncareercounselor.com^
 ||science.islife.bostoncareercounselor.com^
 ||geometryis.life.bostoncareercounselor.com^
-||idk.lol-fr.bostoncareercounselor.com^
 ||geo.metryislife.bostoncareercounselor.com^
 ||wwww.o.bostoncareercounselor.com^
 ||ma.thislife.bostoncareercounselor.com^
@@ -242704,7 +244559,6 @@
 ||thatswhattheywantyoutothink.bostoncareercounselor.com^
 ||ultra.bostoncareercounselor.com^
 ||vcsaxinter.bostoncareercounselor.com^
-||yousifcantleakthis.bostoncareercounselor.com^
 ||pakupaku.bounceme.net^
 ||lenz.bouncers4rent.com^
 ||dns.bovat.net^
@@ -242754,7 +244608,6 @@
 ||imaal.byu.edu^
 ||dns.c0ntroller.de^
 ||kaka3yd.cactostel.site^
-||sio3yd.cactostel.site^
 ||jujuba.cafuringa.org^
 ||dns.cahlen.com^
 ||aduhai.caksono.com^
@@ -243944,23 +245797,26 @@
 ||dns-02.computerservices.co.nz^
 ||adg.datamatter.co.za^
 ||pihole.datamatter.co.za^
+||im.dumaniltd.co.uk^
 ||dns.eliv.co.kr^
+||proxy.foriran.co.uk^
 ||gn-z11.franscois.co.za^
 ||dns.gayanalysing.co.uk^
 ||dns.gi.co.id^
 ||ava.goooalir.co.uk^
 ||baran.goooalir.co.uk^
+||behtarin.goooalir.co.uk^
 ||cr777.goooalir.co.uk^
 ||from.goooalir.co.uk^
 ||joje.goooalir.co.uk^
 ||leomessi.goooalir.co.uk^
+||meshki.goooalir.co.uk^
 ||napoli.goooalir.co.uk^
 ||narooo.goooalir.co.uk^
 ||nigan.goooalir.co.uk^
 ||sefid.goooalir.co.uk^
 ||ag.hostme.co.il^
 ||support.infinityhalo.co.uk^
-||dena.irankhodro.co.uk^
 ||sammyspawnedhotspot.keriss.co.id^
 ||dns.kloiber.co.at^
 ||dns2.kloiber.co.at^
@@ -243981,18 +245837,13 @@
 ||dns.rawalker.co.nz^
 ||speed.runserver.co.uk^
 ||hide.sincevidaokthen.co.uk^
-||pr.sincevidaokthen.co.uk^
-||roto.sincevidaokthen.co.uk^
-||samecore.sincevidaokthen.co.uk^
 ||dns.skuy.co.id^
-||dns.speed-benz.co.uk^
 ||dns.srinivasrao.co.in^
 ||dns1.thylacine.co.nz^
 ||dns2.thylacine.co.nz^
 ||doh.tsmu.co.id^
 ||dns1.understandingcyber.co.uk^
 ||dns.unknown-universe.co.uk^
-||silnet.varfootball.co.uk^
 ||dns.walshnet.co.uk^
 ||agh.workfordemo.co.in^
 ||10bestvpn.co.uk^
@@ -244001,7 +245852,9 @@
 ||akashiro.co.id^
 ||antidnsvpn.co.cc^
 ||binhexsolutions.co.uk^
+||bistoo.co.uk^
 ||blankproxies.co.uk^
+||bo0ji.co.uk^
 ||buystoryapp.co.uk^
 ||cipherdns.co.za^
 ||clearvpn.co.uk^
@@ -244154,7 +246007,6 @@
 ||doh.corpa.me^
 ||resolve.corpa.me^
 ||proxy.corsfix.com^
-||ash.corvellane.com^
 ||adguardhome.fr.couli.fr^
 ||doh.cox.net^
 ||dot.cox.net^
@@ -245221,7 +247073,6 @@
 ||dns.gnb09.id^
 ||moph.go.th^
 ||roadesdyn.go.ro^
-||proxy.gocdn-prime.ir^
 ||dns.goertz.digital^
 ||eime.goip.de^
 ||dohsg.goitoi.co^
@@ -245312,9 +247163,7 @@
 ||ordns.he.net^
 ||0745.masi.ir.he6fhd.ru^
 ||17fh.masi.ir.he6fhd.ru^
-||4475.masi.ir.he6fhd.ru^
 ||731.masi.ir.he6fhd.ru^
-||dh1.masi.ir.he6fhd.ru^
 ||dns.hee.ink^
 ||carolinareaper.heeremans.net^
 ||office.heimtec.com^
@@ -245426,6 +247275,7 @@
 ||dns.iamanuragh.in^
 ||dns.iamninja.ru^
 ||sec.iamninja.ru^
+||manager.iaubpanel.info^
 ||dns-public.ibakerserver.pt^
 ||link-five.ibewlocalzero.com^
 ||link-four.ibewlocalzero.com^
@@ -245460,7 +247310,6 @@
 ||gitea.sukon.idv.tw^
 ||cyliu.idv.tw^
 ||ariobarzanes.ir.igakwvwa.info^
-||pooriyaye-vali.ir.igakwvwa.info^
 ||galaxyiscool.ignorelist.com^
 ||myrdlo.ignorelist.com^
 ||samuel-and-toes.ignorelist.com^
@@ -245948,6 +247797,7 @@
 ||dns.maitrekuc.fr^
 ||dns.malhuda.com^
 ||host.mamadkhatar.com^
+||point.mamadkhatar.com^
 ||dns.mandre.dev^
 ||adguardhome.mangowreath.fun^
 ||adguard.manmademagic.com^
@@ -245999,8 +247849,10 @@
 ||httpdnsmultiapi.meituan.com^
 ||httpdnsmultiapivip.meituan.com^
 ||httpdnsvip.meituan.com^
-||0746.ir.ir.ir.meli-n12.info^
+||0974gv.ir.ir.ir.meli-n12.info^
+||0b03.ir.ir.ir.meli-n12.info^
 ||0o03.ir.ir.ir.meli-n12.info^
+||786.ir.ir.ir.meli-n12.info^
 ||h03.ir.ir.ir.meli-n12.info^
 ||s47n.ir.ir.ir.meli-n12.info^
 ||s7n.ir.ir.ir.meli-n12.info^
@@ -246008,10 +247860,11 @@
 ||21.mmd1.meli-n12.info^
 ||236f1.mmd1.meli-n12.info^
 ||3621.mmd1.meli-n12.info^
+||00569.ir.meli-n13.info^
 ||0418.ir.meli-n13.info^
-||25dh69.ir.meli-n13.info^
-||2dy569.ir.meli-n13.info^
 ||56634.ir.meli-n13.info^
+||j7nf.ir.meli-n13.info^
+||jy7nf.ir.meli-n13.info^
 ||dns.melvin2204.nl^
 ||testaghome.meshkov.info^
 ||dns.mestdag.fr^
@@ -246042,7 +247895,6 @@
 ||prg.miskos.eu^
 ||netcup.mismat.ch^
 ||httpdns.browser.miui.com^
-||mio.mizan23.ir^
 ||media.mkim.click^
 ||doh.mmmalia.com^
 ||afrcloud22.mmv.kr^
@@ -246369,6 +248221,7 @@
 ||ag.node15.com^
 ||pi1.node15.com^
 ||dns.nodoa.me^
+||terial.nofex-co.info^
 ||dns.noidea.xin^
 ||nfnvr.noiselink.com^
 ||www-pro.nolife.uk^
@@ -246464,6 +248317,7 @@
 ||dns.uk-london-1.oraclecloud.com^
 ||dns.us-ashburn-1.oraclecloud.com^
 ||dns.us-phoenix-1.oraclecloud.com^
+||bread.orchardloaf.com^
 ||noads.api.org.pl^
 ||dnsprivacy.org.uk^
 ||kuailianworld.org.cn^
@@ -246472,6 +248326,7 @@
 ||wireguard.osmenoga.com^
 ||forms.osquiz.info^
 ||dns.ostfriese.org^
+||mist.ostrelcraft.com^
 ||river.ostrelcraft.com^
 ||adguard.ota.moe^
 ||adguard2.ota.moe^
@@ -246778,6 +248633,7 @@
 ||void.radio.fm^
 ||dns.radiofisik.ru^
 ||educational.radissontucson.com^
+||olamo.rafkado-co.cyou^
 ||check.ragpets.com^
 ||dns.rajwebhost.com^
 ||ns.ral9005.org^
@@ -246860,7 +248716,6 @@
 ||godlord8465.route64.de^
 ||slnguri99.route64.de^
 ||adguard.rowdyengeesje.nl^
-||yosta.roxa.org^
 ||o.rsaikat.com^
 ||au.rslvr.eu^
 ||bg.rslvr.eu^
@@ -247054,8 +248909,8 @@
 ||auroraivory.sorrelbay.xyz^
 ||dewmint.sorrelbay.xyz^
 ||lark.sorrelbay.xyz^
+||reef.sorrelbay.xyz^
 ||ridge.sorrelbay.xyz^
-||tide.sorrelbay.xyz^
 ||willow.sorrelbay.xyz^
 ||388024.vm.spacecore.network^
 ||adguard.spaceindex.net^
@@ -247314,11 +249169,13 @@
 ||dns.tefuir0829.cn^
 ||nidns.tehnopron.org^
 ||family.dns.teknoholistik.com^
+||ath.telehelp.one^
 ||dub.telehelp.one^
 ||feed.telehelp.one^
 ||inner.telehelp.top^
 ||dns.telekom.de^
 ||d51538618.access.telenet.be^
+||appoint.computistical.exclusive.teleseryerepaly.com^
 ||distributary.realistic.sit-up.teleseryeshd.com^
 ||guard.telesterion.de^
 ||vpn-tw.teng.sh^
@@ -247458,6 +249315,7 @@
 ||92-38-177-16.traefik.me^
 ||92-38-177-17.traefik.me^
 ||edgex.trafficmanager.net^
+||nl.trapxan.ir^
 ||resolv1.trash.net^
 ||resolv2.trash.net^
 ||resolv3.trash.net^
@@ -247534,11 +249392,10 @@
 ||azure.valencaroast.com^
 ||cherrystone.valencaroast.com^
 ||embercrystal.valencaroast.com^
-||galaxy.valencaroast.com^
+||harbor.valencaroast.com^
 ||mistbrook.valencaroast.com^
 ||mistpath.valencaroast.com^
-||mistridge.valencaroast.com^
-||reed.valencaroast.com^
+||orbitdune.valencaroast.com^
 ||sunprism.valencaroast.com^
 ||tide.valencaroast.com^
 ||trailquill.valencaroast.com^
@@ -248812,7 +250669,6 @@
 ||azzico.pw^
 ||b-dns.se^
 ||b-ii.com^
-||b-telega.shop^
 ||b234e85045f9249ab7688778608b2742.top^
 ||b2bwhitelabel.com^
 ||b78772063930e9c944132eff50bfa9cec07cf356.com^
@@ -249558,6 +251414,7 @@
 ||cdnxiaochai.top^
 ||cdnxingxing.top^
 ||cdnzhuifengdao.top^
+||cedarbakes.com^
 ||cedarbranches.com^
 ||censor-check.com^
 ||censortracker.org^
@@ -250564,6 +252421,7 @@
 ||emmmmm.me^
 ||emnzda.com^
 ||emuby.com^
+||en-proxy.com^
 ||enclosr.co^
 ||enclypt.com^
 ||encrypt-panicnitro.me^
@@ -250970,7 +252828,6 @@
 ||fengcheyun.co^
 ||fengcheyun.com^
 ||fern.best^
-||fernrecatquestionmark.shop^
 ||fernwoodvet.com^
 ||fezgate.ovh^
 ||ffq.la^
@@ -251336,6 +253193,7 @@
 ||getnord.org^
 ||getoinfo.com^
 ||getoutline.org^
+||getoutunblock.com^
 ||getproton.me^
 ||getproxylist.com^
 ||getssid.com^
@@ -252395,7 +254253,6 @@
 ||joinmassive.com^
 ||joinyongjiumianfeijichang.com^
 ||jooy.cc^
-||jordansmathwork.org^
 ||jordansmathworkis.life^
 ||josephfamily.org^
 ||joshberg.org^
@@ -253254,7 +255111,6 @@
 ||mediahint.com^
 ||mediavault.ee^
 ||mediavpn.com^
-||megaconnect.click^
 ||megaproxy.com^
 ||megaproxylist.net^
 ||mehide.asia^
@@ -253458,6 +255314,7 @@
 ||mtagprox.com^
 ||mtp-roto.info^
 ||mtpro.xyz^
+||mtproto.online^
 ||mtproxy.mom^
 ||mtyrqg.com^
 ||muchproxy.com^
@@ -253875,6 +255732,7 @@
 ||obeshbarmak.kz^
 ||obfusgated.com^
 ||obhodvpn.help^
+||objectpeak.org^
 ||obokicygo.tattoo^
 ||obscura.net^
 ||oceanbrowser.co^
@@ -254400,6 +256258,7 @@
 ||proxpn.com^
 ||proxsei.com^
 ||proxssl.com^
+||proxtstar.live^
 ||proxy.am^
 ||proxy.cc^
 ||proxy.gd^
@@ -255444,6 +257303,7 @@
 ||superjumpproxy.app^
 ||supermath.site^
 ||supernetobjects.com^
+||superproxy123.com^
 ||supershell.me^
 ||superunlimited.com^
 ||supervpn.best^
@@ -255559,6 +257419,8 @@
 ||talked.run^
 ||talkfirst.ru^
 ||talopruoqlzaok.lat^
+||tamarwood.com^
+||tannel.cc^
 ||tannel.xyz^
 ||tanz.website^
 ||tanz01-5bqcto3e.top^
@@ -255666,6 +257528,7 @@
 ||tianhang.org^
 ||tianhang.shop^
 ||tianhang.site^
+||tianxingwangluo.com^
 ||tiar.app^
 ||tiarap.org^
 ||tifa.cc^
@@ -256623,6 +258486,8 @@
 ||vrubel.tube^
 ||vsbdgef.com^
 ||vsela.ru^
+||vseti.cfd^
+||vseti.lol^
 ||vsphone.com^
 ||vstkp.click^
 ||vtbimdkh.com^
@@ -361797,9 +363662,9 @@
 !
 ! Title: CHN: AdRules DNS List
 ! Description: List for blocking ads in the Chinese region
-! Version: 1.0.43.84
+! Version: 1.0.43.85
 ! Homepage: https://github.com/Cats-Team/AdRules
-! Last modified: 2026-12-25T05:11:14.659Z
+! Last modified: 2026-12-25T13:10:23.729Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -364507,6 +366372,7 @@
 ||5wl8x.xyz^
 ||5wt390pvwz.com^
 ||5wv0y42ub.com^
+||5wvopk2ntxt93xem1nfqtkt.rest^
 ||5wzew9jht.com^
 ||5wzgtq8dpk.com^
 ||5xdz5pz072.com^
@@ -364809,6 +366675,7 @@
 ||6mh8.com^
 ||6mrhrbfqw9.com^
 ||6mujth3wgx.com^
+||6mwc5wtep.com^
 ||6n2443d64.com^
 ||6n528aywi9.com^
 ||6n5uxtcq1l2ncvr19w44iwhnitu525.cfd^
@@ -368122,6 +369989,7 @@
 ||abampuniateducky.cfd^
 ||abandonedfood.pro^
 ||abasesheres.cfd^
+||abashesbetter.rest^
 ||abashfireworks.com^
 ||abassinestevin.com^
 ||abastur.ubmmexico.com^
@@ -375110,6 +376978,7 @@
 ||alladvantage.com^
 ||allanswiwet.click^
 ||allaqxoh.com^
+||allblock.app^
 ||allcars.cn^
 ||allcp.xyz^
 ||alldatalabs.com^
@@ -375180,6 +377049,7 @@
 ||allureddefenceculets.cfd^
 ||alluredscrout.com^
 ||alluringbucket.com^
+||alluutqafahky.space^
 ||alluviocoiffe.cfd^
 ||alluviopurreic.com^
 ||allvfz.chapellerie-traclet.com^
@@ -375592,6 +377462,7 @@
 ||ammja.victoriabeckham.com^
 ||ammkaqpak.in^
 ||ammkthgqgatco.space^
+||ammofolly.cyou^
 ||ammonia20.com^
 ||ammonicdowsing.com^
 ||ammrtmvuuasbg.site^
@@ -379463,6 +381334,7 @@
 ||api.darienseguros.com.br^
 ||api.dasports.com.br^
 ||api.data-analytics.pokemon.com^
+||api.data.pt.mcclatchy.com^
 ||api.datahub-srgssr.ch^
 ||api.datatrics.com^
 ||api.datinghelp.dk^
@@ -383823,6 +385695,7 @@
 ||avgony.xyz^
 ||avhkihpfabt.com^
 ||avhmf.toms.com^
+||avhnufwzao.in^
 ||avhtaapxml.com^
 ||avhxlgougslod.space^
 ||aviatedmidair.com^
@@ -384351,6 +386224,7 @@
 ||ayuyublipped.com^
 ||ayvwhsqziyjts.site^
 ||aywpuuwuotpyr.website^
+||aywvusrcggpbc.online^
 ||aywwuqcewtieo.online^
 ||aywzpgaejburp.site^
 ||ayxbetuxafa.com^
@@ -389974,6 +391848,7 @@
 ||bsna.galeria-kaufhof.de^
 ||bsna.inno.be^
 ||bsna.saks-off-5th.de^
+||bsnddbvtacupt.website^
 ||bsngbnoaqvgns.space^
 ||bsnj.eyeblaster.akadns.net^
 ||bsntowoff.com^
@@ -394991,6 +396866,7 @@
 ||chiefsvibrion.cfd^
 ||chienvoyageur.fr^
 ||chiese.site^
+||chiggatomkin.cyou^
 ||chihiro.nostalgie.fr^
 ||chihuahuadoorstoppond.com^
 ||chihuoguo.me^
@@ -395548,6 +397424,7 @@
 ||ckcikq.dondup.com^
 ||ckdajiipvztly.website^
 ||ckdfz.artah.co^
+||ckdikcjizlcsc.website^
 ||ckerw.xyz^
 ||ckfkkwjvpcsbw.site^
 ||ckfkzn.dubz.com^
@@ -396990,6 +398867,7 @@
 ||cnaqflcgqohiw.site^
 ||cnawrtrimk.com^
 ||cnc.multiax.com^
+||cncfrvamgekxm.space^
 ||cncnails.net^
 ||cnd.landsend.com^
 ||cnd.landsend.de^
@@ -397333,6 +399211,7 @@
 ||colad.au.willpowders.com^
 ||colafaultsruns.com^
 ||colanbalkily.com^
+||colapuchera.com^
 ||colbwxlsfenwn.website^
 ||coldbalance.com^
 ||coldcallpro.com^
@@ -399541,6 +401420,7 @@
 ||cosmosjackson.com^
 ||cosmosmountain.com^
 ||cosmosstorm.mobi^
+||cosmosstorm.pro^
 ||cosplaygalaxy.com^
 ||cosponsorgarnetmorphing.com^
 ||cosshencoital.com^
@@ -400153,6 +402033,7 @@
 ||cqamfaezocuvt.space^
 ||cqbbpf.geewiz.co.za^
 ||cqbkhv.anacapri.com.br^
+||cqbkkpnrupdvk.online^
 ||cqbsq.rezoni.in^
 ||cqbtbkvv.chelseasupplies.com^
 ||cqbuchouhua.com^
@@ -400284,6 +402165,7 @@
 ||craniolgozzan.com^
 ||crankwhetter.cfd^
 ||crannyadministervolunteer.com^
+||crantsbenthal.com^
 ||cranyerika.rest^
 ||crapunpredictablefiddle.com^
 ||crarefundsreview.com^
@@ -402105,6 +403987,7 @@
 ||cyclonesand.com^
 ||cyclopsdial.com^
 ||cyclopslicorn.com^
+||cydersrengue.com^
 ||cydmiagrgipxu.space^
 ||cydoor.com^
 ||cyeabs.luxyhair.com^
@@ -403022,6 +404905,7 @@
 ||d140sbu1b1m3h0.cloudfront.net^
 ||d141wsrw9m4as6.cloudfront.net^
 ||d142i1hxvwe38g.cloudfront.net^
+||d142xaskhyz56v.cloudfront.net^
 ||d145ghnzqbsasr.cloudfront.net^
 ||d147t1kg3swfdd.cloudfront.net^
 ||d14821r0t3377v.cloudfront.net^
@@ -414284,6 +416168,7 @@
 ||dne6rbzy5csnc.cloudfront.net^
 ||dnecea.vacances-lagrange.com^
 ||dneimig.com^
+||dnejwxlgxrxha.space^
 ||dnemkhkbsdbl.com^
 ||dneue.rufskin.com^
 ||dnews.alfaromeo.it^
@@ -418697,6 +420582,7 @@
 ||eevifrenxkyui.website^
 ||eevpcwprwofhz.online^
 ||eewdrt.fashiontofigure.com^
+||eewoocyglohps.website^
 ||eewvlw.shopaquacarpatica.com^
 ||eexdpbhuaohsx.online^
 ||eexlgyn.cn^
@@ -418805,6 +420691,7 @@
 ||efmurkagwzgyy.space^
 ||efmwfw.bellcosme.com^
 ||efoepfgcitoqe.online^
+||efonhlozhvqht.website^
 ||eforu.com^
 ||efpaprrpjzzao.website^
 ||efpec.athleticgreens.com^
@@ -422177,6 +424064,7 @@
 ||eveningreverencesports.com^
 ||eveningunarmed.cfd^
 ||evenpatroller.com^
+||evensankouwhorls.cfd^
 ||event-action.popinfo.jp^
 ||event-api-cs.stardust-tv.com^
 ||event-api.hackle.io^
@@ -422944,6 +424832,7 @@
 ||excavatenearbywand.com^
 ||exccexgnvyyci.space^
 ||exceedinglyrefreshing.com^
+||excellentalto.com^
 ||excellentankle.com^
 ||excellentbadge.pro^
 ||excellentbrass.com^
@@ -423454,6 +425343,7 @@
 ||ezhddx.thesouledstore.com^
 ||ezhlne.plus-search.com^
 ||eziccr.dedoles.cz^
+||ezifkyjexqllh.space^
 ||ezjvr.lifeonrecord.com^
 ||ezkccrmvsqzri.site^
 ||ezkfqjqijfjwt.site^
@@ -423980,6 +425870,7 @@
 ||fancyrat.calebporzio.com^
 ||fancyrat.flatuicolors.com^
 ||fancyrat.keurslager-goeminne.be^
+||fancyriver.me^
 ||fancytravelingrid.com^
 ||fancywhim.com^
 ||fandangomediasettlement.e.epiqnotification.com^
@@ -424945,6 +426836,7 @@
 ||ff2528e9d8.com^
 ||ff31fdce72.com^
 ||ff4.francofest.ca^
+||ff9nqlpgk.com^
 ||ffaputraiwvox.online^
 ||ffbal.modernshelving.com^
 ||ffbbbdc6d3c353211fe2ba39c9f744cd.com^
@@ -426247,6 +428139,7 @@
 ||fjsgnrvkafyrh.space^
 ||fjsgshqhngqkp.site^
 ||fjshxjs.cn^
+||fjskewyhqxman.site^
 ||fjsmzymmzjyck.online^
 ||fjsvu.chatbooks.com^
 ||fjsytjs.cn^
@@ -426601,6 +428494,7 @@
 ||flowgo.com^
 ||flowing.flowkana.com^
 ||flowise.tbllad.com^
+||flowkgurdlepenlop.cfd^
 ||flowpanlive.com^
 ||flowsearch.info^
 ||flowto.it^
@@ -427044,6 +428938,7 @@
 ||footweargrewshaped.com^
 ||footy.to^
 ||fopduzolpqdue.space^
+||fophfcatttuvv.site^
 ||fopkit.com^
 ||foplingstikine.cfd^
 ||foppedsnickgreenuk.cfd^
@@ -427817,6 +429712,7 @@
 ||fracture46.com^
 ||fracturebroadcastsaw.com^
 ||fracturetriangledisillusion.com^
+||fractusjouncedecyne.cyou^
 ||fraelaputback.com^
 ||fraenumchaine.cyou^
 ||fraesem.qpon^
@@ -428570,8 +430466,10 @@
 ||funny.shopvalley.fr^
 ||funnyangle.info^
 ||funnyangle.pro^
+||funnyaster.com^
 ||funnycocoa.biz^
 ||funnycocoa.info^
+||funnyfern.com^
 ||funnyhobby.com^
 ||funnysciencediscounts1.blogspot.com^
 ||funnyvot.com^
@@ -428938,6 +430836,7 @@
 ||fyotue.speck-sports.com^
 ||fyovqgkrvoiyo.website^
 ||fypals.parfumania.nl^
+||fypwkoozuozwc.website^
 ||fyqvlsvraskhk.online^
 ||fyrdungbos.cfd^
 ||fyrkglgzbnwww.online^
@@ -429467,6 +431366,7 @@
 ||gaggedtetrode.com^
 ||gaggigjzganfc.online^
 ||gaggsshp.frankie.com.br^
+||gagsijpinbul.de^
 ||gagy.fr^
 ||gagysn.floward.com^
 ||gahfinallytame.com^
@@ -433878,6 +435778,7 @@
 ||grassyridscorita.cyou^
 ||gratbxfj.com^
 ||grateful-desk.com^
+||gratefulcarbon.com^
 ||gratefulcrane.pro^
 ||gratefuldawn.com^
 ||gratefulfinch.com^
@@ -433933,6 +435834,7 @@
 ||great12.org^
 ||greatarcadehits.com^
 ||greatboard.info^
+||greatcello.com^
 ||greatchime.mobi^
 ||greatdexchange.com^
 ||greatkitten.biz^
@@ -440775,6 +442677,7 @@
 ||gwt26.800.com^
 ||gwtc.sfr.fr^
 ||gwtkjjzopcvyt.online^
+||gwufrnrnioheo.site^
 ||gwupkw.flexform.com.br^
 ||gwvdcsktrvzjc.site^
 ||gwvnfgphqirtq.site^
@@ -441207,6 +443110,7 @@
 ||hagbornflioma.com^
 ||hagech.com^
 ||hagezi.com^
+||haggeistrapttoro.cyou^
 ||hagglebudh.cfd^
 ||haggletsuba.com^
 ||hagglycrappy.com^
@@ -443646,6 +445550,7 @@
 ||hoichcxxdgkit.site^
 ||hoickpinyons.com^
 ||hoicksimban.rest^
+||hoilrmnpsnqds.online^
 ||hoirms.com^
 ||hoistedone.click^
 ||hoitefflate.cyou^
@@ -444473,6 +446378,7 @@
 ||htneakzcupxkt.space^
 ||htnibirsppwyx.online^
 ||htogibvazka.in^
+||htpgfceptxrel.online^
 ||htplayground.com^
 ||htpubmceczzdl.space^
 ||htqfxh.vuch.cz^
@@ -444753,6 +446659,7 @@
 ||hujup.hushblankets.com^
 ||hujwcb.duesseldorfer-jobanzeiger.de^
 ||huk.zouqgallery.com^
+||hukeiryozjtkq.site^
 ||hukgttlvayrpo.site^
 ||huklofkozrstn.space^
 ||huknrghrqtgza.space^
@@ -446176,6 +448083,7 @@
 ||igllmu.chicorei.com^
 ||igloaptopto.net^
 ||igloohq.com^
+||iglprhtqpofzb.website^
 ||igltr.yummie.com^
 ||igmjmb.lights.ie^
 ||ignateignatepredominanteatable.com^
@@ -446465,9 +448373,11 @@
 ||ikebanascapose.com^
 ||ikecwekdmbftc.space^
 ||ikevxbvgyaued.site^
+||ikeybkdnswmrl.space^
 ||ikfchkzsqdpmb.online^
 ||ikfe4izuhbyqrw8gi8gcmiut1oi18vj.rest^
 ||ikghqz.online-marks.com^
+||ikgkbzkaxdbxn.website^
 ||ikgqgwyopctjn.site^
 ||ikgvweawtkcqx.online^
 ||ikhvwypuezafp.site^
@@ -446483,6 +448393,7 @@
 ||iklanmurah.vip^
 ||iklda.cn^
 ||iklparx8i.com^
+||iklrge.com^
 ||ikluiuqwbajcv.website^
 ||iklwdj.modaferraro.com.tr^
 ||ikmkwdeciaszs.website^
@@ -450737,6 +452648,7 @@
 ||itcslocgtbamh.site^
 ||itcu.fmservice.com^
 ||itdsaiva.cfd^
+||iteeus.com^
 ||itefntyjnozqb.site^
 ||iteiqzzmzawtu.online^
 ||itelrkjphlulv.website^
@@ -451409,6 +453321,7 @@
 ||jagisjbavpwdj.space^
 ||jaglessscoliid.cyou^
 ||jagnqc.annevaughandesigns.com^
+||jagvbmfhxsioc.space^
 ||jahid.fuchsiabell.ie^
 ||jahmwv.not4u.kr^
 ||jahvismresined.com^
@@ -452524,6 +454437,7 @@
 ||jkc0idkv.xyz^
 ||jkcmm.therfpsuccesscompany.com^
 ||jkcontrols.co.uk^
+||jkdakdjwfswto.site^
 ||jkdfsjk.adblock360.com^
 ||jkdqm.totaldiabetessupply.com^
 ||jke1.jianke.com^
@@ -453295,6 +455209,7 @@
 ||jrfjcn.mebeli.bg^
 ||jrge.cn^
 ||jrgeqriwwfaoc.online^
+||jrgfyscoaiwpf.space^
 ||jrghiftjhpkdv.website^
 ||jrglthgz.com^
 ||jrgsr.revolve.com^
@@ -453724,6 +455639,7 @@
 ||jugurslrrneem.space^
 ||jugvl.transformationprotein.com^
 ||juhaterskwtho.online^
+||juhmvfclzttnd.space^
 ||juhwscwhvxmhs.site^
 ||juibjoxkjlawy.online^
 ||juiceadv.com^
@@ -453935,6 +455851,7 @@
 ||jvrppsfgbhesf.site^
 ||jvrsr.bettabot.com^
 ||jvrwil.gabor.de^
+||jvrzdnaailvqj.site^
 ||jvrzpetgsgqvy.space^
 ||jvsac.georgiemane.com^
 ||jvsspnnctftej.site^
@@ -454322,6 +456239,7 @@
 ||k69wes8q8.com^
 ||k6d.falang.net^
 ||k6f9acdo.xyz^
+||k6nuljq6vq4ppuvorou3vgfo38b3cwkr1.cfd^
 ||k6p5kaelz.com^
 ||k6r.net^
 ||k6tqhl4zn291qoo5.rest^
@@ -454639,6 +456557,7 @@
 ||kbdhkjgh.gullmarsstrand.se^
 ||kbfqxb.clicknfunny.com^
 ||kbfsrlnmhtgas.space^
+||kbhcbdmtsbthq.space^
 ||kbhfgtanefcxr.website^
 ||kbhgyvoquqcfz.online^
 ||kbhnhrkenrxcw.website^
@@ -454681,6 +456600,7 @@
 ||kbsnaexpvnezu.site^
 ||kbspimym.learndirect.com^
 ||kbswq.bushfirekitchen.com^
+||kbtbilprpaxzm.online^
 ||kbthrx.twojeys.com^
 ||kbttemlxdcjxe.site^
 ||kbugxeslbjc8.com^
@@ -455957,6 +457877,7 @@
 ||knbbb.diesel.com^
 ||knbtpty.xyz^
 ||knc.lv^
+||kncadhtcihblq.website^
 ||kncmcedprghia.space^
 ||kncturaxqdqog.online^
 ||knddnkopoqgpg.site^
@@ -456502,6 +458423,7 @@
 ||krpqxkttewzdu.online^
 ||krpxzaxqykgwi.website^
 ||krpzrjejyniif.online^
+||krqeabshyxnbp.space^
 ||krr894.top^
 ||krsejv.tours4fun.com^
 ||krskux.newhaircaps.com.br^
@@ -457718,6 +459640,7 @@
 ||landkarts.com^
 ||landlordspy.com^
 ||landmantinaja.com^
+||landmengingers.cfd^
 ||landmilbonzery.com^
 ||landscaperedressave.com^
 ||landscapestoleabbey.com^
@@ -457767,6 +459690,7 @@
 ||laphoceen.fr^
 ||lapiesniffers.rest^
 ||lapismizzle.cyou^
+||lapithinswept.cfd^
 ||lapkhy.aventon.com^
 ||lappetsjun.rest^
 ||lappicguanaco.click^
@@ -457812,6 +459736,7 @@
 ||larkinflate.com^
 ||larklilac.com^
 ||larkocean.com^
+||larksnonairzachun.cfd^
 ||larkthunder.me^
 ||larmgeufbmqpn.online^
 ||larnox.info^
@@ -458806,6 +460731,7 @@
 ||lewdstummel.rest^
 ||lewell.fr^
 ||lewis.gct.com^
+||lewpzyehfblrg.site^
 ||lex.hameiri-law.com^
 ||lex.toss.im^
 ||lexapro.1.p2l.info^
@@ -460638,6 +462564,7 @@
 ||ljjfalajlzlig.website^
 ||ljjhdgyqjsyr.com^
 ||ljjinnxdcknpy.online^
+||ljjxvolmwnilz.site^
 ||ljkeuetrgzouh.space^
 ||ljklwagzynotx.website^
 ||ljline.com^
@@ -469596,6 +471523,7 @@
 ||lqpgqbtafi.com^
 ||lqpvvd.naadam.co^
 ||lqpzdi.coppel.com^
+||lqqmyyszrvvsz.space^
 ||lqrpahutfjqjo.site^
 ||lqskzxzoerxjm.website^
 ||lqsowt.mona-mode.fr^
@@ -469612,6 +471540,7 @@
 ||lqvz7e4xa.com^
 ||lqweqk61qlih.click^
 ||lqxjrk.fbs.com^
+||lqxyabmxemiew.space^
 ||lqyefzjryxsfa.site^
 ||lqzayorfcnisr.site^
 ||lqzqz.us.p448.com^
@@ -469656,6 +471585,7 @@
 ||lrjejzefyzbac.space^
 ||lrjjly.rockler.com^
 ||lrjnbf.sabon.co.jp^
+||lrk5mekhb.com^
 ||lrkpzmuxgqbip.space^
 ||lrkt-in.com^
 ||lrl56jv4vnnn2bnl3321.k16qbmbpj5luxo54we.cyou^
@@ -469704,6 +471634,7 @@
 ||lrzgppjhqutnr.space^
 ||lrzlpnigfupflg.com^
 ||ls.advisaonline.com.br^
+||ls.dycdn.net^
 ||ls.luxeshineprofessional.co.nz^
 ||lsancil.top^
 ||lsassoc.com^
@@ -469722,6 +471653,7 @@
 ||lsfcutijcptpd.site^
 ||lsfkadmo.com^
 ||lsfskqpjzosis.space^
+||lsgahgkflbqwk.website^
 ||lsgrpe.rodeodrive.co.jp^
 ||lshovs.matrizauto.pt^
 ||lshuaibin.cn^
@@ -477547,6 +479479,7 @@
 ||merryvault.com^
 ||merterpazar.com^
 ||merve.directstoves.com^
+||mervhkjgcjuiw.site^
 ||mes-bon-plans.fr^
 ||mes.avita.at^
 ||mes.ergojoy.de^
@@ -481334,6 +483267,7 @@
 ||metryx.pl^
 ||mettelindberg.dk^
 ||mettend-hamous.xyz^
+||mettlesclyses.com^
 ||metuz.ec30clean.com^
 ||meubelconfig.jeha.nl^
 ||meubelen.driehoekmeubelen.nl^
@@ -481641,6 +483575,7 @@
 ||miaozhen.com^
 ||miarroba.com^
 ||mias92zmaf.com^
+||miauerjacktar.rest^
 ||miav-cse.avlyun.com^
 ||miayarus.com^
 ||micasa.eventofaturandoalto.com^
@@ -482235,6 +484170,7 @@
 ||mkdhb.ramybrook.com^
 ||mkecozxxvaoul.website^
 ||mkefhmdydhnck.site^
+||mkegrnpeaaldz.space^
 ||mkehaniyybtru.online^
 ||mkejunomqar.com^
 ||mkekzahca.com^
@@ -482629,6 +484565,7 @@
 ||mmsocdgdbsowd.online^
 ||mmsotk.com^
 ||mmsvnwwhayokq.space^
+||mmswagedarxou.online^
 ||mmszxc.top^
 ||mmtgythuozksx.online^
 ||mmtnat.com^
@@ -484798,6 +486735,7 @@
 ||mxfuwvrxudpkr.website^
 ||mxgeppnjtbyig.site^
 ||mxgjuoycnxfgn.website^
+||mxhmutemeuuxt.online^
 ||mxhtd.justbats.com^
 ||mxhugn.herringshoes.co.uk^
 ||mxhunv.kurz-mal-weg.de^
@@ -487103,6 +489041,7 @@
 ||nghivugi92.com^
 ||nghnbogvkojlk.space^
 ||ngicwqnazmecv.online^
+||ngiiunyvbeedi.website^
 ||nginxxx.xyz^
 ||ngishc.top^
 ||ngisnabamsxmp.space^
@@ -488786,6 +490725,7 @@
 ||ntaetj.jeulia.co.uk^
 ||ntaryan.com^
 ||ntbbixmv.com^
+||ntbethewxnyoe.online^
 ||ntbhh.canonpress.com^
 ||ntcfrzpzmeite.site^
 ||ntcpsljddomwh.online^
@@ -489138,6 +491078,7 @@
 ||nwdjmbqeebpzn.site^
 ||nwdknqxufibrh.site^
 ||nwdsgvmnaklvf.site^
+||nwdttevjdtrzv.online^
 ||nwemnd.com^
 ||nwera.xyz^
 ||nwfkjx.gadventures.com^
@@ -490378,6 +492319,7 @@
 ||ofgfkiot.in^
 ||ofgik.site^
 ||ofgjgikbft4.qrmujvt3vljwgv1zznmrq1.cyou^
+||ofgjqsbqpgdpn.online^
 ||ofgogoatan.com^
 ||ofgreencolumn.com^
 ||ofgtmtrack.odontofacility.com^
@@ -490810,6 +492752,7 @@
 ||ojwkmgtrygxra.space^
 ||ojwoqdpiwdt.com^
 ||ojxdcxgkozqw.com^
+||ojxhwdsgyudlg.site^
 ||ojxtxmaivsavq.site^
 ||ojygoysz.soacheck.com^
 ||ojyktbviwfbqx.site^
@@ -491811,6 +493754,7 @@
 ||only-valium.shengen.ru^
 ||only.best-games.today^
 ||only2date.com^
+||onlyblooms.ca^
 ||onlycart.net^
 ||onlycigarette.com^
 ||onlyfanstake.pro^
@@ -492840,6 +494784,7 @@
 ||otaavlxnmqwyi.online^
 ||otakusphere.online^
 ||otakutee.com^
+||otalkkcdelhxi.website^
 ||otapnh.minirodini.com^
 ||otbuzvqq8fm5.com^
 ||otbybdd.petitplaya.com^
@@ -492875,6 +494820,7 @@
 ||otherwiserustyvenomous.com^
 ||otheupwilcqrq.website^
 ||othhxcgwdtpl.com^
+||othihtpfsaujv.site^
 ||othinensile.cfd^
 ||othisf.tagomago.pl^
 ||othoxnahsrf.in^
@@ -493119,6 +495065,7 @@
 ||outpro.net^
 ||outprycheir.com^
 ||outpush.net^
+||outracewagatibanquo.cyou^
 ||outrageoussquad.com^
 ||outrailfoulish.com^
 ||outraveprinkledrought.cfd^
@@ -493376,6 +495323,7 @@
 ||owvkfujan.com^
 ||owvqpfbrrk.com^
 ||owwbulasllttm.space^
+||owxaffdfiob.in^
 ||owxcmf.naire-seisakusho.jp^
 ||owxjywbradusj.online^
 ||owywlwjvvkcjc.site^
@@ -493888,6 +495836,7 @@
 ||p7h1silo3f.app.cainthus.com^
 ||p7kgoxrho.com^
 ||p7w3bmhmns.com^
+||p876i7gijbjy628g8bxkrm7hiz8.cfd^
 ||p8u.hinet.net^
 ||p8v8ww8rs.com^
 ||p8ydfra.lvditoys.com^
@@ -495494,6 +497443,7 @@
 ||pbogarwurwgxp.com^
 ||pbogouiw.event.miceconnex.com^
 ||pbokotlibvpet.website^
+||pbopfayp3.com^
 ||pbox.no.photobox.com^
 ||pbox.photobox.at^
 ||pbox.photobox.be^
@@ -495734,6 +497684,7 @@
 ||pdtyhplauzdtu.online^
 ||pduerkul.com^
 ||pduiz.juiceplus.com^
+||pdumoontrmwtd.space^
 ||pdupdate.organiccrap.com^
 ||pdurhalrmokeb.space^
 ||pduwvp.chanti.dk^
@@ -496805,6 +498756,7 @@
 ||pig.curtisherbert.com^
 ||pig.nigano.com^
 ||pig.notion.chat^
+||pigdomlaulauantar.cyou^
 ||pigeon.ashlean.com^
 ||pigeon.thankyuu.com^
 ||pigeoncontentmentcotton.com^
@@ -498095,6 +500047,7 @@
 ||plo.pearlinsurance.com^
 ||ploaz54.com^
 ||plocap.com^
+||ploczvfjxuaxf.space^
 ||plof69.com^
 ||plongezdanslabdkj.carte-gr.total.fr^
 ||plorexdry.com^
@@ -498828,6 +500781,7 @@
 ||pos23t6jw.com^
 ||posableinspect.rest^
 ||poseursaedine.click^
+||poseurstariri.com^
 ||posewardenreligious.com^
 ||posgrados-unisabana-edu-co-1207474081.p04.elqsandbox.com^
 ||posgrados.unisabana.edu.co^
@@ -499243,6 +501197,7 @@
 ||prawn.lionsmouth.digital^
 ||prawnspieltragia.cfd^
 ||prawnyattorns.com^
+||prawnyclomped.cfd^
 ||prayersoriginate.com^
 ||prayexplodesyndrome.com^
 ||prbii.rugs-direct.com^
@@ -499305,6 +501260,7 @@
 ||prebid.scope3.com^
 ||prebid.tapatalk.com^
 ||prebid.trustedstack.com^
+||prebidpici.com^
 ||precariouscowardgreatly.com^
 ||precautionnoughtsam.com^
 ||precedentblackened.com^
@@ -499794,6 +501750,7 @@
 ||privitize.com^
 ||privrebinds.click^
 ||privy.com^
+||privyrecords.com^
 ||privyshagrag.cfd^
 ||prizefamily.com^
 ||prizes.co.uk^
@@ -501461,6 +503418,7 @@
 ||pvx.autohome.com.cn^
 ||pvx.xcar.com.cn^
 ||pvyaezptceaba.website^
+||pvybnyzijakfa.site^
 ||pvymlsvo.xyz^
 ||pvzesryoifiit.online^
 ||pvzwcgmwulngj.site^
@@ -502832,6 +504790,7 @@
 ||qnqvm.nohohomehawaii.com^
 ||qnrtf.paparazziaccessories.com^
 ||qnscvrwvccjme.online^
+||qnsp9xns4.com^
 ||qnsr.com^
 ||qntm.pro^
 ||qnuqorqohlcxy.online^
@@ -503936,6 +505895,7 @@
 ||qzgn652dp.com^
 ||qzhjpkgifhcfh.space^
 ||qzhwkhkpnpjxq.com^
+||qziwudvxehuaw.space^
 ||qzizvxzcdvxnd.website^
 ||qzkuoj.mislish.com^
 ||qzl8.destinia.fi^
@@ -505218,6 +507178,7 @@
 ||redeastbay.com^
 ||redebitapedom.com^
 ||redeemcontagiontransmitted.com^
+||redefinethe.net^
 ||redeifyfurrier.click^
 ||redelivauthcentre.com^
 ||redelivercadpost.com^
@@ -505702,6 +507663,7 @@
 ||reliable.elgas.com.au^
 ||reliablecandle.com^
 ||reliableceaseswat.com^
+||reliablecherry.com^
 ||reliablecrown.com^
 ||reliableguardianindifference.com^
 ||reliablelinen.com^
@@ -507714,6 +509676,7 @@
 ||ronnoble.com^
 ||ronracepub.com^
 ||ronswank.com^
+||ronyonswastabl.rest^
 ||ronzq.nooreebeauty.com^
 ||roobetaffiliates.com^
 ||roois.nurseyard.com^
@@ -509554,6 +511517,7 @@
 ||rvpjv.commodityfragrances.com^
 ||rvptmn.elmenyplaza.hu^
 ||rvpxfvzbbww.com^
+||rvpznwrmnvpox.website^
 ||rvrnfeialnzxz.online^
 ||rvrpushserv.com^
 ||rvrvqzbxqtmtz.online^
@@ -509828,6 +511792,7 @@
 ||rzluolcvjtiuh.space^
 ||rzmarketing.realization.com^
 ||rzmpg.elderlifefinancial.com^
+||rzmqlkokibgcp.space^
 ||rzneekilff.com^
 ||rznkohtdshknm.site^
 ||rznscya.cn^
@@ -511497,6 +513462,7 @@
 ||saflcoofffi.com^
 ||safnzazafgih.in^
 ||safsdvc.com^
+||saftlyshah.rest^
 ||safusltfdpxfs.online^
 ||safzzlmoaafhm.space^
 ||sagaciousexceptingrate.com^
@@ -512234,6 +514200,7 @@
 ||savorystructure.com^
 ||savttuegxztst.site^
 ||sawap.equifax.com^
+||sawbucksnyes.com^
 ||sawfish.hxd-lab.de^
 ||sawfish.loqbooq.app^
 ||sawin.dublinmintoffice.ie^
@@ -512794,6 +514761,7 @@
 ||scout.bergfreunde.no^
 ||scout.bergfreunde.se^
 ||scout.data.funkedigital.de^
+||scouterdaw.com^
 ||scoutervayu.com^
 ||scouthssocmen.com^
 ||scowljkqwjtvj.online^
@@ -512832,6 +514800,7 @@
 ||screen-mates.com^
 ||screen.buzzvil.com^
 ||screenaddict.thewhizproducts.com^
+||screenandhire.com^
 ||screencast-o-matic.fr^
 ||screenfetch.com^
 ||screenhurtfuldelicatessen.com^
@@ -512947,6 +514916,7 @@
 ||scwuyu.build.co.kr^
 ||scxjzworwsxhn.online^
 ||scxkqiokavdyh.online^
+||scybrvecnzapm.site^
 ||scyjupzqmyvwn.site^
 ||scyphimurlock.cfd^
 ||scyunztvkunuw.website^
@@ -514246,6 +516216,7 @@
 ||send.preply.com^
 ||send2url.com^
 ||sendalswaefu.com^
+||sendblooms.ca^
 ||sendbox.nocoshop.ru^
 ||sendbox.topupload.ru^
 ||senddroid.com^
@@ -522665,6 +524636,7 @@
 ||sheoil.newyorkandcompany.com^
 ||sheolswrntburrock.cyou^
 ||shepherd.ff.avast.com^
+||sherbetpeptids.click^
 ||sheregesh-io.traveler.today^
 ||sheriatomalgia.com^
 ||sherlock-events-sampler.ebay.com^
@@ -523417,6 +525389,7 @@
 ||sindonpavis.cyou^
 ||sinebryuga.link^
 ||sinera.org^
+||sinescaffoy.com^
 ||sinfo.awrostamani.com^
 ||sinfo.dtcidev.co^
 ||singeseczemas.cfd^
@@ -523973,6 +525946,7 @@
 ||skulpgodlikeagamous.cyou^
 ||skunk.gameworkersolidarity.com^
 ||skunkedgryde.com^
+||skuunspvkldcs.online^
 ||skvmc.atomstoastronauts.com^
 ||skvnlg.unisportstore.at^
 ||skvpwecqrbovi.online^
@@ -529467,6 +531441,7 @@
 ||smoothdeclarationoperative.com^
 ||smoothglove.biz^
 ||smoothhmph.com^
+||smoothoyster.me^
 ||smoothrose.com^
 ||smoothurl.com^
 ||smoppleuncase.com^
@@ -551691,6 +553666,7 @@
 ||steroidprop.com^
 ||sterolsawaited.com^
 ||stertouring.com^
+||stervemiconia.com^
 ||stescud.com^
 ||stethyclapt.cfd^
 ||steun.blanket.eu^
@@ -553158,6 +555134,7 @@
 ||sup.superlabels.co.uk^
 ||sup.unamourdetapis.com^
 ||supafter.com^
+||supahastler.click^
 ||supaoyedsvqnb.site^
 ||supapush.net^
 ||supariairily.cyou^
@@ -557808,6 +559785,7 @@
 ||tdf1.laredoute.fr^
 ||tdf1.vente-unique.pt^
 ||tdf1.vivabox.fr^
+||tdfuoumhjnnur.website^
 ||tdggiuyetdzij.site^
 ||tdgii.loft.com^
 ||tdgobe.au.urth.co^
@@ -558768,6 +560746,7 @@
 ||tfrln.prostatehealthreport.com^
 ||tfrmesses.rest^
 ||tfs.rottne.com^
+||tfssyounzscaa.site^
 ||tfsuggestion.live^
 ||tftboakvzyols.website^
 ||tftfbezn.com^
@@ -559521,6 +561500,7 @@
 ||tilburyflewed.cyou^
 ||tilearoma.com^
 ||tilerypursers.qpon^
+||tilestalayot.com^
 ||tilhyw.lampen24.nl^
 ||tillequal.com^
 ||tillersdartosungrave.cfd^
@@ -568808,6 +570788,7 @@
 ||tserver.lovarank.com^
 ||tsesmxqnhiihy.site^
 ||tsfidvbipwedg.site^
+||tsflwfmjthizq.site^
 ||tsg.thesteelgallery.co.uk^
 ||tsgcb.freepeople.com^
 ||tsgusoxp.ceaksan.com^
@@ -569589,6 +571570,7 @@
 ||tweengirlsforum.pk^
 ||tweetdeck.fr^
 ||tweetdeck.net.anwalt.de^
+||tweezesvigia.click^
 ||twelvedawn.com^
 ||twentiethsupplantdark.com^
 ||twentydowrylocate.com^
@@ -569596,6 +571578,7 @@
 ||twentytrek.com^
 ||twerpseyebeam.cyou^
 ||twerpuveitic.com^
+||twesirrukxa.de^
 ||tweurx.baltic.se^
 ||twf.wechselfabrik.de^
 ||twfcgu.the-couple.com^
@@ -569841,6 +571824,7 @@
 ||tyimgmegpirwo.online^
 ||tyingtastevolleyball.com^
 ||tyj.cxxciyprg1nbhmw.cyou^
+||tyjgfrththptw.online^
 ||tyjitvdujivma.space^
 ||tyjspv.bakalavr-magistr.ru^
 ||tykecl.niche-a-chien.com^
@@ -570145,6 +572129,7 @@
 ||uaazwczowtfswj.com^
 ||uabigf.borgione.it^
 ||uabrbzcvkxvax.website^
+||uabukyzidlqex.site^
 ||uabvpjljbbaqa.website^
 ||uac.etnews.com^
 ||uac.heraldcorp.com^
@@ -570684,6 +572669,7 @@
 ||ufnbgh.meierq.com^
 ||ufnkti.belleetbio.com^
 ||ufnzsv.electrolider.com^
+||ufocxrumkfgxy.website^
 ||ufofrowstplumy.cfd^
 ||ufoig.pacagen.com^
 ||ufomuvddhotgb.online^
@@ -572178,6 +574164,7 @@
 ||unynuatetmujq.space^
 ||unypud.cn^
 ||unyzea.aboutyou.sk^
+||unzenlutose.cyou^
 ||unztsyto.caraudiogigant.nl^
 ||uo12.com^
 ||uoakp.leminimacaron.com^
@@ -572190,6 +574177,7 @@
 ||uoejql.fashion-hr.com^
 ||uofcdl.lagos.com^
 ||uofddaueodbeq.space^
+||uogfbhwssmwwd.space^
 ||uogqym.christopherandbanks.com^
 ||uogzih.profinfo.pl^
 ||uohdu.venus.com^
@@ -572781,6 +574769,7 @@
 ||useful-claim.com^
 ||usefulblock.com^
 ||usefulcontentsites.com^
+||usefulgate.biz^
 ||usefullyvirginity.com^
 ||usefulmetal.com^
 ||usefulorchid.com^
@@ -574202,6 +576191,7 @@
 ||va6test.va6prodt.test.cjmadobe.com^
 ||vaatjcfcwvjsa.space^
 ||vaatmetu.net^
+||vaatukonstwui.space^
 ||vabpfbbtzs.com^
 ||vabtbjzuwbzki.online^
 ||vacancyconsiderably.com^
@@ -575025,6 +577015,7 @@
 ||veyzafer.saesonvis.dk^
 ||vezsyr.bxblue.com.br^
 ||vf.startpage.com^
+||vf4wmtnp5fgzhe.rest^
 ||vfadnduognhzg.website^
 ||vfamnpvtqmhpw.site^
 ||vfazqt.smallable.com^
@@ -575109,6 +577100,7 @@
 ||vfvyoz.shoott.com^
 ||vfwektumalyop.com^
 ||vfxinv.terraelements.de^
+||vfxqjgqxwwjvd.online^
 ||vfymgla.com^
 ||vfyz2jncwu.com^
 ||vfzfkmeq.byaagaard.com^
@@ -575430,7 +577422,6 @@
 ||videovor.fr^
 ||vider-image.com^
 ||vider-pl.pl^
-||vider.cc^
 ||vider.com.pl^
 ||vider.info.pl^
 ||vidfiles.net.mydays.de^
@@ -576062,6 +578053,7 @@
 ||vizzvk.originalorganics.co.uk^
 ||vj.quanjingpay.com^
 ||vj.robrun.games^
+||vj1qxuz49opx2k1ytxineu97w.rest^
 ||vjagm.joinnalena.com^
 ||vjbeoxtxjpvis.space^
 ||vjcgldwobwola.site^
@@ -576171,6 +578163,7 @@
 ||vkptcf.dagoma.fr^
 ||vkpwnuxlgtepw.website^
 ||vkqbqmlp.realveed.com^
+||vkqlxflkbldew.online^
 ||vkrbl.faithgateway.com^
 ||vkrdts.finestore.ro^
 ||vkscdg.solocruceros.com^
@@ -576466,7 +578459,6 @@
 ||vod-media-aka.warnermediacdn.com^
 ||vod-mplayer.sooplive.com^
 ||vod-tv.pl^
-||vod.film^
 ||vodfix.pl^
 ||vodlist.com^
 ||vodobyve.pro^
@@ -577821,6 +579813,7 @@
 ||wagatihobble.click^
 ||wagenerastiancanters.cfd^
 ||wagepawnage.rest^
+||wageredhalest.click^
 ||wagerinjects.rest^
 ||wagerjoint.com^
 ||wagershare.com^
@@ -579493,6 +581486,7 @@
 ||weepylack.com^
 ||weevilypiquet.com^
 ||wefk2dgegr.com^
+||wefkwoflhslza.online^
 ||wefnxcbkgvsku.site^
 ||wefoidnknsl.net^
 ||weg.weegallery.com^
@@ -580372,6 +582366,7 @@
 ||windowthink.com^
 ||windowthrilling.com^
 ||windowylarvule.com^
+||windsorcacajao.rest^
 ||windsplay.com^
 ||windsurf-telemetry.codeium.com^
 ||windwardhollow.com^
@@ -581431,6 +583426,7 @@
 ||wrhv.education.gouv.fr^
 ||wriestgarrick.com^
 ||wriizixfbdovb.space^
+||wringerstrepspinks.cfd^
 ||wringlesaviour.click^
 ||wristample.com^
 ||wristedblazes.rest^
@@ -581483,6 +583479,7 @@
 ||wrxdsplmtfwzp.space^
 ||wrxixuknpvjxm.website^
 ||wrxxqiblvunde.site^
+||wrybillacca.com^
 ||wrysrtitoqbgn.online^
 ||wrysslfwwaimye.com^
 ||wrztsf.dasique.co.kr^
@@ -581646,6 +583643,7 @@
 ||wthrlcikushhbq.com^
 ||wtiaw.top^
 ||wtienle.top^
+||wtigrljbdbnlq.online^
 ||wtjtvkrwdyett.site^
 ||wtkwvpmfylpqj.space^
 ||wtlfrlrhzwtru.site^
@@ -581786,6 +583784,7 @@
 ||wuytb.com^
 ||wuytl.com^
 ||wuzbhjpvsf.com^
+||wuzzergola.cyou^
 ||wv.5.p2l.info^
 ||wvbcoi.tui.ch^
 ||wvcinqjh.krans.ai^
@@ -585139,6 +587138,7 @@
 ||xenical.3.p2l.info^
 ||xenical.4.p2l.info^
 ||xenlzn.icu^
+||xenptltmlulty.online^
 ||xeoezl.major7.net^
 ||xeoxif5772r169kr4kekm7t3.cfd^
 ||xepaijcfgvzje.online^
@@ -585353,6 +587353,7 @@
 ||xhtgfx.deutschesee.de^
 ||xhtkm35sw.com^
 ||xhuahy.juwelo.it^
+||xhuhfqj3eh3xozg21brv.cfd^
 ||xhunajtipm.com^
 ||xhupcewu.in^
 ||xhuqhgmc.com^
@@ -585520,6 +587521,7 @@
 ||xjorwrazdqlzg.online^
 ||xjq.jxmqkj.com^
 ||xjq5.belambra.be^
+||xjqsuxluespkm.website^
 ||xjrvwz.com^
 ||xjrwxfdphc.com^
 ||xjsefd.materik-m.ru^
@@ -586906,6 +588908,7 @@
 ||xngjk.bfreeaustralia.com.au^
 ||xnhhzlkr.com^
 ||xniyaklqxkech.website^
+||xnjkfvoandbjb.space^
 ||xnjkjowmtijwa.online^
 ||xnjkxplrasnqu.space^
 ||xnjlqdvgyqonu.site^
@@ -587593,6 +589596,7 @@
 ||xwwglzogmn.com^
 ||xwxgjtxsrnkrh.space^
 ||xwxkorepqjcnt.site^
+||xwyctvdsjtezh.site^
 ||xwykyqfj.com^
 ||xwymcnvm.toucansolution.co.uk^
 ||xwzbpkku-i.site^
@@ -589125,6 +591129,7 @@
 ||yoda.villoid.se^
 ||yodimedia.com^
 ||yodjmbkeiafuf.website^
+||yodledwusopper.cyou^
 ||yodo1.com^
 ||yodsvexer.cyou^
 ||yoebympnetbjx.site^
@@ -590628,6 +592633,7 @@
 ||zdkjr.xyz^
 ||zdl4o6sp3.com^
 ||zdldqo.pens.com^
+||zdllwkdhxumwj.online^
 ||zdlmxwlwmcaqj.space^
 ||zdlnhv.xyz^
 ||zdmbl.xyz^
@@ -591041,6 +593047,7 @@
 ||zhanzhang.net^
 ||zhaozongqq.com^
 ||zhawhs.nantucketlooms.com^
+||zhbhxxlqjowla.website^
 ||zhcmli.ayakkabidunyasi.com.tr^
 ||zhcxvk.qvc.com^
 ||zhdpyo.saveeye.co.kr^
